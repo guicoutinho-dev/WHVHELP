@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T20:32:51.654Z",
+  "generatedAt": "2026-12-17T03:49:29.640Z",
   "sources": [
     {
       "id": "adzuna",
       "ok": true,
-      "fetched": 3571,
-      "kept": 2047,
+      "fetched": 3569,
+      "kept": 2039,
       "error": null
     },
     {
@@ -1882,6 +1882,31 @@
       }
     },
     {
+      "id": "adzuna:6007166861",
+      "title": "Machinery Operator",
+      "category": "Other",
+      "employmentType": "full_time",
+      "employer": "Warakirri Cropping",
+      "location": {
+        "city": "Forbes Area",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-17T07:23:35.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Company Description We’re looking for a motivated Machinery Operator , for Solterra’s newest cropping aggregation Coolana in Southern New South Wales close to Forbes. Spanning around 9,500ha , this farm offers scale, efficiency, and high-quality soil, making it well-suited for broadacre cropping. Th",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/6007166861"
+      }
+    },
+    {
       "id": "adzuna:5976633715",
       "title": "Project Manager - Electrical Construction",
       "category": "Construction",
@@ -1969,36 +1994,6 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5978201526"
-      }
-    },
-    {
-      "id": "adzuna:5967960843",
-      "title": "A1 - Poultry Farm Worker – Big Dutchman Equipment",
-      "category": "Farm",
-      "employmentType": "full_time",
-      "employer": "Pinoy Pro Services",
-      "location": {
-        "city": "East Brisbane",
-        "state": "QLD",
-        "postcode": null
-      },
-      "pay": {
-        "min": 68640,
-        "max": 72800,
-        "period": "year",
-        "currency": "AUD"
-      },
-      "postedAt": "2026-11-17T03:32:37.000Z",
-      "firstSeenAt": "2026-11-18T04:01:46.967Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Poultry Farm Worker – Big Dutchman Equipment Job Brief We are seeking two (5) reliable and experienced Poultry Farm Workers to join our operations in Brisbane . This position is specifically for individuals with hands-on experience operating and maintaining Big Dutchman poultry systems. This is an o",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5967960843"
       }
     },
     {
@@ -2514,6 +2509,31 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/6004578417"
+      }
+    },
+    {
+      "id": "adzuna:6007174951",
+      "title": "Meat Process Workers - Eagle Farm - Immediate Start",
+      "category": "Other",
+      "employmentType": "part_time",
+      "employer": "PorkFolio",
+      "location": {
+        "city": "Eagle Farm",
+        "state": "QLD",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-17T07:28:51.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Introduction SunPork Group is Australia’s leading farmer-owned and operated pork producer, committed to delivering the highest quality fresh Australian pork to market. With over 1,500 employees across 52 locations in Australia and New Zealand, we take pride in being a trusted name in the industry. W",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/6007174951"
       }
     },
     {
@@ -4942,31 +4962,6 @@
       }
     },
     {
-      "id": "adzuna:5992784793",
-      "title": "Kitchen Hand",
-      "category": "Hospitality",
-      "employmentType": "full_time",
-      "employer": "TGI Fridays",
-      "location": {
-        "city": "South Maitland",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-12-07T11:56:52.000Z",
-      "firstSeenAt": "2026-12-08T05:53:07.104Z",
-      "regionalWork": {
-        "417": "unknown",
-        "462": "unknown"
-      },
-      "summary": "Feed Your Friday Feeling! Born in New York. Famous around the world. TGI FRIDAYS has been shaking up the dining scene since 1965, bold flavours, big smiles, and zero boring moments. We’re now rocking 18 venues across Australia and growing fast. We’re firing up the grill and in the hunt for Kitchen H",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5992784793"
-      }
-    },
-    {
       "id": "adzuna:5994549056",
       "title": "Kitchen Hand",
       "category": "Hospitality",
@@ -6082,31 +6077,6 @@
       }
     },
     {
-      "id": "adzuna:5973904576",
-      "title": "Hospitality Assistant - Kitchen Hand",
-      "category": "Hospitality",
-      "employmentType": "part_time",
-      "employer": "Infinite Aged Care",
-      "location": {
-        "city": "Ashmore",
-        "state": "QLD",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-21T20:27:05.000Z",
-      "firstSeenAt": "2026-12-13T07:11:08.836Z",
-      "regionalWork": {
-        "417": "unknown",
-        "462": "unknown"
-      },
-      "summary": "The Role At Infinite Aged Care, our Hotel Services team plays a critical role in delivering high-quality hospitality and support services that enhance the daily lives of our residents. This includes opportunities across Housekeeping, Servery, Kitchen Assistant, and Café roles, all contributing to a ",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5973904576"
-      }
-    },
-    {
       "id": "adzuna:5973065555",
       "title": "Kitchen Hand | Grill Americano Sydney",
       "category": "Hospitality",
@@ -6189,6 +6159,36 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5973065556"
+      }
+    },
+    {
+      "id": "adzuna:6004809511",
+      "title": "COOK REQUIRED FOR INDIAN RESTAURANT",
+      "category": "Hospitality",
+      "employmentType": "full_time",
+      "employer": "SUBISA & DRISTI PTY LTD",
+      "location": {
+        "city": "Australia",
+        "state": null,
+        "postcode": null
+      },
+      "pay": {
+        "min": 79500,
+        "max": 79500,
+        "period": "year",
+        "currency": "AUD"
+      },
+      "postedAt": "2026-12-15T19:28:49.000Z",
+      "firstSeenAt": "2026-12-15T17:29:46.029Z",
+      "regionalWork": {
+        "417": "unknown",
+        "462": "unknown"
+      },
+      "summary": "Prepare and cook varieties of Indian curries, Tandoori Naan, Roti, Gulab-Jamun, Kulfi, rice varieties, etc Seasoning food during cooking to meet the required standard Marination of meats and poultry according to the recipes Preparing food to meet special dietary requirements. Responsible for cleanli",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/6004809511"
       }
     },
     {
@@ -6357,36 +6357,6 @@
       }
     },
     {
-      "id": "adzuna:6004809511",
-      "title": "COOK REQUIRED FOR INDIAN RESTAURANT",
-      "category": "Hospitality",
-      "employmentType": "full_time",
-      "employer": "SUBISA & DRISTI PTY LTD",
-      "location": {
-        "city": "Australia",
-        "state": null,
-        "postcode": null
-      },
-      "pay": {
-        "min": 79500,
-        "max": 79500,
-        "period": "year",
-        "currency": "AUD"
-      },
-      "postedAt": "2026-12-15T19:28:49.000Z",
-      "firstSeenAt": "2026-12-15T17:29:46.029Z",
-      "regionalWork": {
-        "417": "unknown",
-        "462": "unknown"
-      },
-      "summary": "Prepare and cook varieties of Indian curries, Tandoori Naan, Roti, Gulab-Jamun, Kulfi, rice varieties, etc Seasoning food during cooking to meet the required standard Marination of meats and poultry according to the recipes Preparing food to meet special dietary requirements. Responsible for cleanli",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/6004809511"
-      }
-    },
-    {
       "id": "adzuna:5989806012",
       "title": "Kitchen hand - Westpac Lockleys Adelaide",
       "category": "Hospitality",
@@ -6494,6 +6464,121 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5987236909"
+      }
+    },
+    {
+      "id": "adzuna:6003055988",
+      "title": "Chef",
+      "category": "Hospitality",
+      "employmentType": "full_time",
+      "employer": "Celtic Corner Bar & Bistro",
+      "location": {
+        "city": "Manly",
+        "state": "QLD",
+        "postcode": null
+      },
+      "pay": {
+        "min": 80000,
+        "max": 85000,
+        "period": "year",
+        "currency": "AUD"
+      },
+      "postedAt": "2026-12-14T13:19:46.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unknown",
+        "462": "unknown"
+      },
+      "summary": "About Us Celtic Corner Bar & Bistro is a busy, well-established venue in Manly. We serve hearty, quality pub and bistro food alongside a relaxed Celtic-inspired atmosphere. We're looking for an experienced and passionate Chef to join our kitchen team. About the Role We're looking for a skilled and m",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/6003055988"
+      }
+    },
+    {
+      "id": "adzuna:5986183851",
+      "title": "Kitchen Hand (Casual) - Strathfield Golf Club",
+      "category": "Hospitality",
+      "employmentType": null,
+      "employer": "The Fresh Collective",
+      "location": {
+        "city": "Sydney CBD",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-02T23:50:59.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unknown",
+        "462": "unknown"
+      },
+      "summary": "Strathfield Golf Club is looking for a dedicated casual Kitchen Hand to join our culinary team. Please note that the venue is not accessible by public transport, thus own transport is a must. Benefits Free parking on site Flexible hours for shifts Free staff meals for shifts over 6 hours Be part of ",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5986183851"
+      }
+    },
+    {
+      "id": "adzuna:5988291224",
+      "title": "Kitchen Hand (Casual) - Strathfield Golf Club",
+      "category": "Hospitality",
+      "employmentType": "part_time",
+      "employer": "The Fresh Collective",
+      "location": {
+        "city": "Sydney",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": {
+        "min": 72800,
+        "max": 104000,
+        "period": "year",
+        "currency": "AUD"
+      },
+      "postedAt": "2026-12-04T03:54:35.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Strathfield Golf Club is looking for a dedicated casual Kitchen Hand to join our culinary team. Please note that the venue is not accessible by public transport, thus own transport is a must. Benefits Free parking on site Flexible hours for shifts Free staff meals for shifts over 6 hours Be part of ",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5988291224"
+      }
+    },
+    {
+      "id": "adzuna:5968640101",
+      "title": "Kitchen Hand (Early Childhood) - Central Coast",
+      "category": "Childcare",
+      "employmentType": "part_time",
+      "employer": "Rise Early Learning",
+      "location": {
+        "city": "Charmhaven",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": {
+        "min": 62400,
+        "max": 72800,
+        "period": "year",
+        "currency": "AUD"
+      },
+      "postedAt": "2026-11-17T16:28:39.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "We are currently seeking a reliable and enthusiastic Kitchen Hand (Support Worker) to join the team at our Early Education service in Charmhaven, NSW! Do you enjoy working across a variety of tasks in a fast-paced and fun environment? Are you interested in a hands-on role that supports the day-to-da",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5968640101"
       }
     },
     {
@@ -6733,7 +6818,7 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/5976989630?se=JNd354_58RGdMLHS8Wu_gw&v=A5FFD944DC7D8E65FA5099A8ADA5FAE39CA40D3A"
+        "url": "https://www.adzuna.com.au/land/ad/5976989630?se=yp1z4sz58RGibrMDDdm1XQ&v=A5FFD944DC7D8E65FA5099A8ADA5FAE39CA40D3A"
       }
     },
     {
@@ -8168,7 +8253,7 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/5983029851?se=2BIO6Y_58RGl7Jk4ruVApA&v=F637FF7DF94A830BE6A5D2366309686FC3D67F6C"
+        "url": "https://www.adzuna.com.au/land/ad/5983029851?se=pFBZ48z58RGJoN_Hs_XFPg&v=F637FF7DF94A830BE6A5D2366309686FC3D67F6C"
       }
     },
     {
@@ -8397,36 +8482,6 @@
       }
     },
     {
-      "id": "adzuna:5988175182",
-      "title": "Full Time Chef | Applejack Hospitality Group | Sydney",
-      "category": "Hospitality",
-      "employmentType": "full_time",
-      "employer": "Applejack Hospitality",
-      "location": {
-        "city": "Sydney",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": {
-        "min": 78000,
-        "max": null,
-        "period": "year",
-        "currency": "AUD"
-      },
-      "postedAt": "2026-12-04T02:02:21.000Z",
-      "firstSeenAt": "2026-12-10T11:56:50.860Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Applejack Hospitality runs some of Sydney's coolest bars and restaurants. These include; The Botanist, Kirribilli The Butler, Potts Point Bopp & Tone, CBD Forresters, Surry Hills RAFI, North Sydney Taphouse, Sydney UrbnSurf, Sydney Olympic Park Opera Bar, Sydney Winnies, Sydney Gonzo, Sydney As a Fu",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5988175182"
-      }
-    },
-    {
       "id": "adzuna:5972439565",
       "title": "Commi Chef",
       "category": "Hospitality",
@@ -8454,6 +8509,36 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5972439565"
+      }
+    },
+    {
+      "id": "adzuna:5988175182",
+      "title": "Full Time Chef | Applejack Hospitality Group | Sydney",
+      "category": "Hospitality",
+      "employmentType": "full_time",
+      "employer": "Applejack Hospitality",
+      "location": {
+        "city": "Sydney",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": {
+        "min": 78000,
+        "max": null,
+        "period": "year",
+        "currency": "AUD"
+      },
+      "postedAt": "2026-12-04T02:02:21.000Z",
+      "firstSeenAt": "2026-12-10T11:56:50.860Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Applejack Hospitality runs some of Sydney's coolest bars and restaurants. These include; The Botanist, Kirribilli The Butler, Potts Point Bopp & Tone, CBD Forresters, Surry Hills RAFI, North Sydney Taphouse, Sydney UrbnSurf, Sydney Olympic Park Opera Bar, Sydney Winnies, Sydney Gonzo, Sydney As a Fu",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5988175182"
       }
     },
     {
@@ -8589,31 +8674,6 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5994674813"
-      }
-    },
-    {
-      "id": "adzuna:6001955994",
-      "title": "Head Chef, Sous Chef, Line Cooks and Kitchen Attendants",
-      "category": "Hospitality",
-      "employmentType": "full_time",
-      "employer": "The Sporting Globe",
-      "location": {
-        "city": "Greensborough",
-        "state": "VIC",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-12-13T13:05:55.000Z",
-      "firstSeenAt": "2026-12-13T07:11:08.836Z",
-      "regionalWork": {
-        "417": "unknown",
-        "462": "unknown"
-      },
-      "summary": "NOW HIRING: HEAD CHEF, SOUS CHEF, LINE COOKS & COOKS The Sporting Globe Greensborough, opening November This November, The Sporting Globe opens in Greensborough, and it’s set to become the flagship of the Sporting Globe brand. Multi-level. Sports bar. Gaming. Big screens everywhere you look, with pr",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/6001955994"
       }
     },
     {
@@ -8768,7 +8828,7 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/5978234175?se=2BIO6Y_58RGl7Jk4ruVApA&v=0CB65D7E221F607959395FB676652DB82EA2B00D"
+        "url": "https://www.adzuna.com.au/land/ad/5978234175?se=pFBZ48z58RGJoN_Hs_XFPg&v=0CB65D7E221F607959395FB676652DB82EA2B00D"
       }
     },
     {
@@ -8799,6 +8859,31 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5988175177"
+      }
+    },
+    {
+      "id": "adzuna:5992336076",
+      "title": "Catering Assistant/Cook",
+      "category": "Hospitality",
+      "employmentType": null,
+      "employer": "St Basil's Homes SA",
+      "location": {
+        "city": "Christie Downs",
+        "state": "SA",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-06T23:49:24.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Create Culinary Moments with Meaning Not-for-profit salary sacrifice benefits available up to $15,899 Casual opportunity (morning and afternoon availability required) Christie Downs At St Basil’s Homes, we don’t just serve meals; we create moments of connection and joy for our residents, reflecting ",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5992336076"
       }
     },
     {
@@ -10277,31 +10362,6 @@
       }
     },
     {
-      "id": "adzuna:5967835267",
-      "title": "Junior Bartender/Bartender",
-      "category": "Hospitality",
-      "employmentType": "part_time",
-      "employer": "7 Alfred",
-      "location": {
-        "city": "Melbourne CBD",
-        "state": "VIC",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-17T01:01:09.000Z",
-      "firstSeenAt": "2026-11-18T04:01:46.967Z",
-      "regionalWork": {
-        "417": "unknown",
-        "462": "unknown"
-      },
-      "summary": "About the Venue & The Role – 7 Alfred Situated in Melbourne’s CBD, 7 Alfred is a modern steak-frites restaurant dedicated to one exceptional dish: premium O’Connor grass-fed scotch fillet with crisp tallow-fried fries and house-made sauces. With vibrant dining, intimate bars, and laneway seating, 7 ",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5967835267"
-      }
-    },
-    {
       "id": "adzuna:5994612298",
       "title": "Bartender",
       "category": "Hospitality",
@@ -10954,61 +11014,6 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/6000105490"
-      }
-    },
-    {
-      "id": "adzuna:5968638393",
-      "title": "Bartender",
-      "category": "Hospitality",
-      "employmentType": "part_time",
-      "employer": "Marriott International",
-      "location": {
-        "city": "Sydney",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-17T16:28:23.000Z",
-      "firstSeenAt": "2026-11-18T04:01:46.967Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Description NATURAL TALENT Explore an exciting new career path at W Hotels where your natural talent is celebrated. W Hotel’s work culture is uniquely designed to spark your imagination and curiosity while bringing the W experience to life for guests. W Sydney is now casting for Bartenders for our P",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5968638393"
-      }
-    },
-    {
-      "id": "adzuna:5981102260",
-      "title": "Bartender",
-      "category": "Hospitality",
-      "employmentType": "part_time",
-      "employer": "Pty",
-      "location": {
-        "city": "Queensland",
-        "state": "QLD",
-        "postcode": null
-      },
-      "pay": {
-        "min": 70720,
-        "max": 70720,
-        "period": "year",
-        "currency": "AUD"
-      },
-      "postedAt": "2026-11-28T07:37:09.000Z",
-      "firstSeenAt": "2026-11-28T00:48:42.249Z",
-      "regionalWork": {
-        "417": "unknown",
-        "462": "unknown"
-      },
-      "summary": "Overview Minor Hotels is one of Australasia’s largest accommodation providers, managing over 70 properties in the region and a global portfolio of 640 properties across more than 66 countries. Our brands, Anantara, Avani, Oaks, NH Hotels, NH Collection, nhow, and Tivoli, span six continents, includi",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5981102260"
       }
     },
     {
@@ -11757,31 +11762,6 @@
       }
     },
     {
-      "id": "adzuna:5982772477",
-      "title": "Bartender - Cuvee Lounge Bar",
-      "category": "Hospitality",
-      "employmentType": "part_time",
-      "employer": "Accor",
-      "location": {
-        "city": "East Brisbane",
-        "state": "QLD",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-30T04:53:24.000Z",
-      "firstSeenAt": "2026-12-13T07:11:08.836Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Company Description Be ready to elevate your skills and ability. Join our hotel community, and you can surpass your own expectations as well as those of our guests. We will encourage you explore innovative ways to enhance every guest experience, as you continue to master your craft. When you help us",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5982772477"
-      }
-    },
-    {
       "id": "adzuna:5999010863",
       "title": "Food & Beverage Attendant / Bartender",
       "category": "Hospitality",
@@ -11854,6 +11834,31 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5999907723"
+      }
+    },
+    {
+      "id": "adzuna:5968638168",
+      "title": "Bartender - Curious bar (Casual)",
+      "category": "Hospitality",
+      "employmentType": "part_time",
+      "employer": "Marriott International",
+      "location": {
+        "city": "Melbourne",
+        "state": "VIC",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-11-17T16:28:22.000Z",
+      "firstSeenAt": "2026-12-14T02:52:02.942Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Description Are you excited to work and create epic moments for guests at our multi-award-winning venues? Come and join Marriott International, the largest hotel network in the world. W Melbourne is one of Marriott's luxury brands, and our mission is to ignite curiosity and expand worlds. Our tribe ",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5968638168"
       }
     },
     {
@@ -12352,31 +12357,6 @@
       }
     },
     {
-      "id": "adzuna:5968638168",
-      "title": "Bartender - Curious bar (Casual/Part Time)",
-      "category": "Hospitality",
-      "employmentType": "part_time",
-      "employer": "Marriott International",
-      "location": {
-        "city": "Melbourne",
-        "state": "VIC",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-17T16:28:22.000Z",
-      "firstSeenAt": "2026-12-14T02:52:02.942Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Description Are you excited to work and create epic moments for guests at our multi-award-winning venues? Come and join Marriott International, the largest hotel network in the world. W Melbourne is one of Marriott's luxury brands, and our mission is to ignite curiosity and expand worlds. Our tribe ",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5968638168"
-      }
-    },
-    {
       "id": "adzuna:5980688830",
       "title": "Bartender - Have you got what it takes?",
       "category": "Hospitality",
@@ -12449,6 +12429,31 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5989793622"
+      }
+    },
+    {
+      "id": "adzuna:5989797972",
+      "title": "Section Waiter, Bartender, Barista, Runner & Supervisor | The James",
+      "category": "Hospitality",
+      "employmentType": "full_time",
+      "employer": "SRG Hospitality",
+      "location": {
+        "city": "Millers Point",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-05T03:47:52.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unknown",
+        "462": "unknown"
+      },
+      "summary": "SRG Hospitality is hiring | Runner · Section Waiter · Bartender · Barista · Restaurant Supervisor Start on the floor and see how far it takes you. Our founders began their careers as a waitperson and a kitchen hand, and many of our leaders today started exactly where you will. We're building our fro",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5989797972"
       }
     },
     {
@@ -13802,31 +13807,6 @@
       }
     },
     {
-      "id": "adzuna:5981924724",
-      "title": "Hospitality Services Assistant",
-      "category": "Hospitality",
-      "employmentType": "part_time",
-      "employer": "Epworth",
-      "location": {
-        "city": "East Melbourne",
-        "state": "VIC",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-29T03:44:29.000Z",
-      "firstSeenAt": "2026-11-27T15:46:46.127Z",
-      "regionalWork": {
-        "417": "unknown",
-        "462": "unknown"
-      },
-      "summary": "Company Description Epworth HealthCare is Victoria’s largest not-for-profit private health care group, renowned for excellence in diagnosis, treatment, care and rehabilitation. Epworth is an innovator in Australia’s health system, embracing the latest in evidence-based medicine to pioneer treatments",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5981924724"
-      }
-    },
-    {
       "id": "adzuna:5969948604",
       "title": "Hospitality Assistant - Kincumber",
       "category": "Hospitality",
@@ -14073,7 +14053,7 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/5983277615?se=3ETp8I_58RGdMLHS8Wu_gw&v=A91D34332FE1E72A68470749791A980B6281C437"
+        "url": "https://www.adzuna.com.au/land/ad/5983277615?se=lAoQ58z58RGebu80NCc2_w&v=A91D34332FE1E72A68470749791A980B6281C437"
       }
     },
     {
@@ -14219,6 +14199,36 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/6005130814"
+      }
+    },
+    {
+      "id": "adzuna:5975659671",
+      "title": "Architectural Draftsperson",
+      "category": "Other",
+      "employmentType": "full_time",
+      "employer": "U+I Building Studio",
+      "location": {
+        "city": "Northern Beaches",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": {
+        "min": 79500,
+        "max": 82000,
+        "period": "year",
+        "currency": "AUD"
+      },
+      "postedAt": "2026-11-23T12:52:24.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Job Title: Architectural Draftsperson (Full-Time) Employer: IKUS PTY LTD (trading as UI Building Studio) Location: Northern Beaches, Sydney, NSW (On-site) Employment Type: Full-Time (38 hours per week) Remuneration: $79,500 – $82,000 per annum (base salary, excluding 12% superannuation) About the St",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5975659671"
       }
     },
     {
@@ -15634,6 +15644,36 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/6003835834"
+      }
+    },
+    {
+      "id": "adzuna:6007166485",
+      "title": "Housekeeping Cleaner",
+      "category": "Cleaning",
+      "employmentType": "part_time",
+      "employer": "St Vincent’s Health Australia",
+      "location": {
+        "city": "Sydney",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": {
+        "min": 64480,
+        "max": 64480,
+        "period": "year",
+        "currency": "AUD"
+      },
+      "postedAt": "2026-12-17T07:23:32.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Job Description: Role title: Housekeeping Cleaner Role type: Casual Shifts: Night shifts, usually 6:00 PM- 11:30 PM Department and location: Environmental Services, Mater Hospital, North Sydney Salary: 31.12 AUD base per hour super Salary Sacrifice: Competitive salary packaging - Please click here t",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/6007166485"
       }
     },
     {
@@ -17757,31 +17797,6 @@
       }
     },
     {
-      "id": "adzuna:5984750694",
-      "title": "Part-Time School Cleaner- Ashgrove",
-      "category": "Cleaning",
-      "employmentType": "part_time",
-      "employer": "Cleanworks Australia",
-      "location": {
-        "city": "Ashgrove",
-        "state": "QLD",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-12-02T00:36:35.000Z",
-      "firstSeenAt": "2026-12-02T09:42:19.380Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "About Cleanworks Australia Cleanworks Australia is one of the country’s most respected commercial cleaning companies. For over 20 years, we’ve delivered high-quality ongoing, one-off, and specialist cleaning services to businesses across a wide range of industries nationwide — and we continue to gro",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5984750694"
-      }
-    },
-    {
       "id": "adzuna:5998111312",
       "title": "Register Your Interest to Join Our Gympie Team - Cleaner, Housekeeper & Food Services Assistant",
       "category": "Cleaning",
@@ -17809,6 +17824,31 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5998111312"
+      }
+    },
+    {
+      "id": "adzuna:5984750694",
+      "title": "Part-Time School Cleaner- Ashgrove",
+      "category": "Cleaning",
+      "employmentType": "part_time",
+      "employer": "Cleanworks Australia",
+      "location": {
+        "city": "Ashgrove",
+        "state": "QLD",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-02T00:36:35.000Z",
+      "firstSeenAt": "2026-12-02T09:42:19.380Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "About Cleanworks Australia Cleanworks Australia is one of the country’s most respected commercial cleaning companies. For over 20 years, we’ve delivered high-quality ongoing, one-off, and specialist cleaning services to businesses across a wide range of industries nationwide — and we continue to gro",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5984750694"
       }
     },
     {
@@ -17842,6 +17882,31 @@
       }
     },
     {
+      "id": "adzuna:5986349425",
+      "title": "Part-Time School Cleaner- Kadina, SA",
+      "category": "Cleaning",
+      "employmentType": "part_time",
+      "employer": "Cleanworks Australia",
+      "location": {
+        "city": "Kadina",
+        "state": "SA",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-03T01:01:37.000Z",
+      "firstSeenAt": "2026-12-03T14:05:05.178Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "About Cleanworks Australia Cleanworks Australia is one of the country’s most respected commercial cleaning companies. For over 20 years, we’ve delivered high-quality ongoing, one-off, and specialist cleaning services to businesses across a wide range of industries nationwide — and we continue to gro",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5986349425"
+      }
+    },
+    {
       "id": "adzuna:5968639922",
       "title": "Commercial Cleaning - Cairns City",
       "category": "Cleaning",
@@ -17872,31 +17937,6 @@
       }
     },
     {
-      "id": "adzuna:5986349425",
-      "title": "Part-Time School Cleaner- Kadina, SA",
-      "category": "Cleaning",
-      "employmentType": "part_time",
-      "employer": "Cleanworks Australia",
-      "location": {
-        "city": "Kadina",
-        "state": "SA",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-12-03T01:01:37.000Z",
-      "firstSeenAt": "2026-12-03T14:05:05.178Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "About Cleanworks Australia Cleanworks Australia is one of the country’s most respected commercial cleaning companies. For over 20 years, we’ve delivered high-quality ongoing, one-off, and specialist cleaning services to businesses across a wide range of industries nationwide — and we continue to gro",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5986349425"
-      }
-    },
-    {
       "id": "adzuna:5976751275",
       "title": "Public Area Attendant",
       "category": "Cleaning",
@@ -17919,31 +17959,6 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5976751275"
-      }
-    },
-    {
-      "id": "adzuna:5993465141",
-      "title": "Housekeeping Room / Cleaning Attendants",
-      "category": "Cleaning",
-      "employmentType": "full_time",
-      "employer": "Rydges Hotels & Resorts",
-      "location": {
-        "city": "Tamworth",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-12-08T01:37:17.000Z",
-      "firstSeenAt": "2026-12-08T05:53:07.104Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "The Powerhouse Tamworth is the region’s landmark property, recently undergoing a multi‑million dollar redevelopment that delivers a 5 star guest experience. The hotel comprises 61 5 star rooms & 20 serviced apartments, The Workshop Kitchen restaurant, Coal Bunker Bar & several boutique rooms for mee",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5993465141"
       }
     },
     {
@@ -18004,6 +18019,31 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5996343150"
+      }
+    },
+    {
+      "id": "adzuna:5993465141",
+      "title": "Housekeeping Room / Cleaning Attendants",
+      "category": "Cleaning",
+      "employmentType": "full_time",
+      "employer": "Rydges Hotels & Resorts",
+      "location": {
+        "city": "Tamworth",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-08T01:37:17.000Z",
+      "firstSeenAt": "2026-12-08T05:53:07.104Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "The Powerhouse Tamworth is the region’s landmark property, recently undergoing a multi‑million dollar redevelopment that delivers a 5 star guest experience. The hotel comprises 61 5 star rooms & 20 serviced apartments, The Workshop Kitchen restaurant, Coal Bunker Bar & several boutique rooms for mee",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5993465141"
       }
     },
     {
@@ -19864,6 +19904,31 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5995737766"
+      }
+    },
+    {
+      "id": "adzuna:5968640112",
+      "title": "Room Attendant (Part Time) - Melbourne CBD",
+      "category": "Cleaning",
+      "employmentType": "part_time",
+      "employer": "Challenger Services Group",
+      "location": {
+        "city": "Melbourne",
+        "state": "VIC",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-11-17T16:28:39.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Room Attendant – 5-Star Hotel | Melbourne CBD | Part Time Multiple rosters available across Monday - Friday Challenger Services Group is an award-winning national provider of outsourced workforce solutions, partnering with some of Australia's most recognised hotels, commercial properties, aged care ",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5968640112"
       }
     },
     {
@@ -23267,31 +23332,6 @@
       }
     },
     {
-      "id": "adzuna:5967971393",
-      "title": "AI - Forklift Operator",
-      "category": "Warehouse",
-      "employmentType": "full_time",
-      "employer": "Pinoy Pro Services",
-      "location": {
-        "city": "Adelaide",
-        "state": "SA",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-17T03:43:08.000Z",
-      "firstSeenAt": "2026-12-15T17:29:46.029Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Forklift Operator / Production Support (LF Licence Required) Job Brief Monroe Australia is seeking three (3) reliable and safety-driven Forklift Operators to join our team in Adelaide, SA . This role is for an immediate start and offers ongoing employment. In this position, you will be responsible f",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5967971393"
-      }
-    },
-    {
       "id": "adzuna:5970230198",
       "title": "Forklift Operator / Yardman",
       "category": "Warehouse",
@@ -24357,28 +24397,33 @@
       }
     },
     {
-      "id": "adzuna:5972315922",
-      "title": "Skilled Labourer Brisbane November",
-      "category": "Construction",
+      "id": "adzuna:5989197692",
+      "title": "Civil Engineering Technician",
+      "category": "Other",
       "employmentType": "full_time",
-      "employer": "JV Recruitment",
+      "employer": "Link Force",
       "location": {
-        "city": "Brisbane",
-        "state": "QLD",
+        "city": "Heathridge",
+        "state": "WA",
         "postcode": null
       },
-      "pay": null,
-      "postedAt": "2026-11-20T14:16:44.000Z",
-      "firstSeenAt": "2026-11-20T19:23:39.936Z",
+      "pay": {
+        "min": 92000,
+        "max": 92000,
+        "period": "year",
+        "currency": "AUD"
+      },
+      "postedAt": "2026-12-04T17:58:48.000Z",
+      "firstSeenAt": "2026-11-18T04:01:46.967Z",
       "regionalWork": {
         "417": "unlikely",
         "462": "unlikely"
       },
-      "summary": "JV Recruitment is currently seeking experienced Skilled Construction Labourers for a range of commercial and residential construction projects across Brisbane and the surrounding suburbs. We have multiple opportunities available for reliable, hardworking labourers who are confident using hand and po",
+      "summary": "Full-time Civil Engineering Technician position available with competitive salary. Work in dynamic team in Joondalup, WA 6027. Position: Full-Time Civil Engineering Technician. Salary: $92,000 - $95,000 plus superannuation. Job Ad Category and Subcategory: Category: Civil Engineering Draftspersons a",
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5972315922"
+        "url": "https://www.adzuna.com.au/details/5989197692"
       }
     },
     {
@@ -24409,36 +24454,6 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5988926496"
-      }
-    },
-    {
-      "id": "adzuna:5989197692",
-      "title": "Civil Engineering Technician",
-      "category": "Other",
-      "employmentType": "full_time",
-      "employer": "Link Force",
-      "location": {
-        "city": "Heathridge",
-        "state": "WA",
-        "postcode": null
-      },
-      "pay": {
-        "min": 92000,
-        "max": 92000,
-        "period": "year",
-        "currency": "AUD"
-      },
-      "postedAt": "2026-12-04T17:58:48.000Z",
-      "firstSeenAt": "2026-11-18T04:01:46.967Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Full-time Civil Engineering Technician position available with competitive salary. Work in dynamic team in Joondalup, WA 6027. Position: Full-Time Civil Engineering Technician. Salary: $92,000 - $95,000 plus superannuation. Job Ad Category and Subcategory: Category: Civil Engineering Draftspersons a",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5989197692"
       }
     },
     {
@@ -25067,36 +25082,6 @@
       }
     },
     {
-      "id": "adzuna:5988301796",
-      "title": "Trade Assistant",
-      "category": "Construction",
-      "employmentType": "full_time",
-      "employer": "Aston Advantage",
-      "location": {
-        "city": "Australia",
-        "state": null,
-        "postcode": null
-      },
-      "pay": {
-        "min": 68640,
-        "max": 68640,
-        "period": "year",
-        "currency": "AUD"
-      },
-      "postedAt": "2026-12-04T04:04:57.000Z",
-      "firstSeenAt": "2026-12-04T09:22:41.284Z",
-      "regionalWork": {
-        "417": "unknown",
-        "462": "unknown"
-      },
-      "summary": "Job Description Trade Assistant | Camelia| $40-$42 per hour penalties ️ Opportunity: Join a busy precast concrete yard building formwork boxes, preparing moulds, pouring concrete, stripping moulds and assisting with general production. Experience: Precast, formwork, carpentry, construction, concrete",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5988301796"
-      }
-    },
-    {
       "id": "adzuna:6000424066",
       "title": "Scaffolders & Scaffolding Labourers",
       "category": "Construction",
@@ -25207,61 +25192,6 @@
       }
     },
     {
-      "id": "adzuna:5973437308",
-      "title": "Ticketed Labourers",
-      "category": "Construction",
-      "employmentType": "full_time",
-      "employer": "JV Recruitment",
-      "location": {
-        "city": "Brisbane",
-        "state": "QLD",
-        "postcode": null
-      },
-      "pay": {
-        "min": 76960,
-        "max": 93600,
-        "period": "year",
-        "currency": "AUD"
-      },
-      "postedAt": "2026-11-21T14:17:41.000Z",
-      "firstSeenAt": "2026-11-21T04:40:45.249Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "We are currently looking for experienced Ticketed Construction Labourers to assist on a range of projects throughout Brisbane! Opportunities are available across North Brisbane, South Brisbane and surrounding suburbs. The roles will require you to assist trades on active construction sites, operate ",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5973437308"
-      }
-    },
-    {
-      "id": "adzuna:5971583760",
-      "title": "Road Worker",
-      "category": "Construction",
-      "employmentType": "full_time",
-      "employer": "CoreStaff",
-      "location": {
-        "city": "New South Wales",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-19T23:43:19.000Z",
-      "firstSeenAt": "2026-12-14T02:52:02.942Z",
-      "regionalWork": {
-        "417": "unknown",
-        "462": "unknown"
-      },
-      "summary": "We are seeking a reliable and motivated Road Worker to join the team in Dubbo, supporting the construction, maintenance and improvement of road infrastructure across NSW. Pay Rate: $44.29/hr Super Shifts times: 7:00am - 16:00pm Location: Dubbo Roster: 9 Day Fortnight Key Responsibilities: Perform ge",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5971583760"
-      }
-    },
-    {
       "id": "adzuna:5994672071",
       "title": "Civil Labourer",
       "category": "Construction",
@@ -25289,6 +25219,31 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5994672071"
+      }
+    },
+    {
+      "id": "adzuna:5971583760",
+      "title": "Road Worker",
+      "category": "Construction",
+      "employmentType": "full_time",
+      "employer": "CoreStaff",
+      "location": {
+        "city": "New South Wales",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-11-19T23:43:19.000Z",
+      "firstSeenAt": "2026-12-14T02:52:02.942Z",
+      "regionalWork": {
+        "417": "unknown",
+        "462": "unknown"
+      },
+      "summary": "We are seeking a reliable and motivated Road Worker to join the team in Dubbo, supporting the construction, maintenance and improvement of road infrastructure across NSW. Pay Rate: $44.29/hr Super Shifts times: 7:00am - 16:00pm Location: Dubbo Roster: 9 Day Fortnight Key Responsibilities: Perform ge",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5971583760"
       }
     },
     {
@@ -25594,6 +25549,111 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5984374418"
+      }
+    },
+    {
+      "id": "adzuna:5968895590",
+      "title": "Experienced Labourers",
+      "category": "Construction",
+      "employmentType": "full_time",
+      "employer": "JV Recruitment",
+      "location": {
+        "city": "South Yarra",
+        "state": "VIC",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-11-17T21:28:26.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unknown",
+        "462": "unknown"
+      },
+      "summary": "We are currently looking for experienced construction labourers to assist on a range of apartments and light commercial projects throughout Metro Melbourne. We have a number of projects throughout suburbs such as South Yarra, Oakleigh & Elwood. Ongoing work along with overtime for the right candidat",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5968895590"
+      }
+    },
+    {
+      "id": "adzuna:5978118038",
+      "title": "Skilled Labourers",
+      "category": "Construction",
+      "employmentType": "full_time",
+      "employer": "JV Recruitment",
+      "location": {
+        "city": "East Brisbane",
+        "state": "QLD",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-11-25T19:46:27.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "JV Recruitment is on the lookout for experienced and reliable skilled labourers to join our growing team across Brisbane and surrounding suburbs. With a range of construction projects underway and more kicking off in the coming weeks, we are looking for labourers who are confident using power tools,",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5978118038"
+      }
+    },
+    {
+      "id": "adzuna:5971264669",
+      "title": "Trade Assistant – Floating Dock Installation",
+      "category": "Other",
+      "employmentType": "full_time",
+      "employer": "The Trustee for AAG Operation Trust",
+      "location": {
+        "city": "Perth",
+        "state": "WA",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-11-19T18:35:29.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "About Our Client: Our client is a Perth-based business that designs, supplies and installs modular floating dock systems, from drive-on boat docks, jet ski docks and tinny docks to pontoons, walkways, jetties, swim platforms and commercial marinas. Their docks are built to handle tough Western Austr",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5971264669"
+      }
+    },
+    {
+      "id": "adzuna:5971720933",
+      "title": "Demolition Labourers - Noosa",
+      "category": "Construction",
+      "employmentType": "full_time",
+      "employer": "Dash Group",
+      "location": {
+        "city": "Noosa Area",
+        "state": "QLD",
+        "postcode": null
+      },
+      "pay": {
+        "min": 37,
+        "max": 37,
+        "period": "hour",
+        "currency": "AUD"
+      },
+      "postedAt": "2026-11-20T01:05:31.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unknown",
+        "462": "unknown"
+      },
+      "summary": "Join the Dash Group Team – Demolition Labourers Wanted! Dash Group is growing, and we’re looking for reliable and motivated Demolition Labourers to join our team for ongoing Demolition projects across the sunshine coast region and Noosa. If you’re hands-on, hardworking, and ready to make an impact o",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5971720933"
       }
     },
     {
@@ -26367,31 +26427,6 @@
       }
     },
     {
-      "id": "adzuna:5971583718",
-      "title": "Road Workers / Labourers - MR Licence",
-      "category": "Other",
-      "employmentType": "full_time",
-      "employer": "CoreStaff",
-      "location": {
-        "city": "New South Wales",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-19T23:43:18.000Z",
-      "firstSeenAt": "2026-11-18T04:01:46.967Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Full Job Description: Road Workers / Labourers – MR Licence Location: Singleton, NSW $45.45 per hour Super | 9-Day Fortnight | Potential Extension CoreStaff is currently seeking reliable and hardworking Road Workers / Labourers to join the Transport for NSW (TfNSW) team based at the Singleton Depot.",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5971583718"
-      }
-    },
-    {
       "id": "adzuna:5994083970",
       "title": "Traffic Management Team Leader",
       "category": "Other",
@@ -26419,6 +26454,31 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5994083970"
+      }
+    },
+    {
+      "id": "adzuna:5971583718",
+      "title": "Road Workers / Labourers - MR Licence",
+      "category": "Other",
+      "employmentType": "full_time",
+      "employer": "CoreStaff",
+      "location": {
+        "city": "New South Wales",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-11-19T23:43:18.000Z",
+      "firstSeenAt": "2026-11-18T04:01:46.967Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Full Job Description: Road Workers / Labourers – MR Licence Location: Singleton, NSW $45.45 per hour Super | 9-Day Fortnight | Potential Extension CoreStaff is currently seeking reliable and hardworking Road Workers / Labourers to join the Transport for NSW (TfNSW) team based at the Singleton Depot.",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5971583718"
       }
     },
     {
@@ -26902,31 +26962,6 @@
       }
     },
     {
-      "id": "adzuna:6003767581",
-      "title": "Plant Operator/Labourer- Town Streets",
-      "category": "Other",
-      "employmentType": "full_time",
-      "employer": "Cloncurry Shire council",
-      "location": {
-        "city": "Cloncurry",
-        "state": "QLD",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-12-15T00:18:09.000Z",
-      "firstSeenAt": "2026-12-14T23:49:27.489Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Cloncurry Shire Council is seeking a Plant Operator / Labourer to join our Town Streets team within the Infrastructure & Environment Department. This role plays an important part in maintaining the presentation and functionality of Cloncurry’s streets, parks and public spaces. If you enjoy working o",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/6003767581"
-      }
-    },
-    {
       "id": "adzuna:5989019191",
       "title": "General Hand",
       "category": "Other",
@@ -26954,6 +26989,31 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5989019191"
+      }
+    },
+    {
+      "id": "adzuna:6003767581",
+      "title": "Plant Operator/Labourer- Town Streets",
+      "category": "Other",
+      "employmentType": "full_time",
+      "employer": "Cloncurry Shire council",
+      "location": {
+        "city": "Cloncurry",
+        "state": "QLD",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-15T00:18:09.000Z",
+      "firstSeenAt": "2026-12-14T23:49:27.489Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Cloncurry Shire Council is seeking a Plant Operator / Labourer to join our Town Streets team within the Infrastructure & Environment Department. This role plays an important part in maintaining the presentation and functionality of Cloncurry’s streets, parks and public spaces. If you enjoy working o",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/6003767581"
       }
     },
     {
@@ -27257,31 +27317,6 @@
       }
     },
     {
-      "id": "adzuna:5986782410",
-      "title": "Labourer Roads Maintenance",
-      "category": "Other",
-      "employmentType": "full_time",
-      "employer": "Orange City Council",
-      "location": {
-        "city": "Australia",
-        "state": null,
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-12-03T09:13:10.000Z",
-      "firstSeenAt": "2026-12-11T05:07:18.806Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Your Future at Council: Work amongst our community and be a positive public facing ambassador for Orange City Council Assist to maintain the local infrastructure to improve life-span and usability Prioritise safety and ensure safe work practices for yourself, your colleagues and our community Delive",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5986782410"
-      }
-    },
-    {
       "id": "adzuna:5977706114",
       "title": "Marketing Operations & Systems Specialist",
       "category": "Other",
@@ -27364,6 +27399,36 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5970544954"
+      }
+    },
+    {
+      "id": "adzuna:5973065821",
+      "title": "HR Truck Driver with Plant Experience",
+      "category": "Driving",
+      "employmentType": "full_time",
+      "employer": "Charter Diligence Pty Ltd",
+      "location": {
+        "city": "Narrandera",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": {
+        "min": 101795,
+        "max": 101795,
+        "period": "year",
+        "currency": "AUD"
+      },
+      "postedAt": "2026-11-21T02:49:16.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Our Client Join a NSW Government road construction and maintenance team delivering essential road infrastructure across the Riverina region. Based mainly in Narrandera, you'll work alongside an experienced civil crew operating trucks, machinery and equipment to keep regional roads safe and reliable.",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5973065821"
       }
     },
     {
@@ -28687,31 +28752,6 @@
       }
     },
     {
-      "id": "adzuna:5969935465",
-      "title": "Plumber",
-      "category": "Trades",
-      "employmentType": "full_time",
-      "employer": "Downer",
-      "location": {
-        "city": "South Brisbane",
-        "state": "QLD",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-18T17:31:33.000Z",
-      "firstSeenAt": "2026-11-18T23:40:54.779Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Description Our Social Infrastructure and Citizen Service business has an opportunity for a registered/licenced Plumber to join the team supporting the South Bank TAFE contract. Reporting to the Facilities Manager and working with experience trades team, you will be responsible for undertaking all b",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5969935465"
-      }
-    },
-    {
       "id": "adzuna:5996774577",
       "title": "Carpenter",
       "category": "Trades",
@@ -28967,6 +29007,31 @@
       }
     },
     {
+      "id": "adzuna:5984614521",
+      "title": "Plumbing Tradesman",
+      "category": "Other",
+      "employmentType": null,
+      "employer": "O'Brien Plumbing",
+      "location": {
+        "city": "Bundaberg East",
+        "state": "QLD",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-01T23:54:57.000Z",
+      "firstSeenAt": "2026-12-02T09:42:19.380Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Enjoy job security with the successful and growing O'Brien Group Attractive and rewarding salary Great opportunities to utilize your leadership skills and progress your career This is a great opportunity for a Plumbing Tradesperson to join a highly motivated customer focused team. You will liaise wi",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5984614521"
+      }
+    },
+    {
       "id": "adzuna:5999906414",
       "title": "Pressure Pipe Welder/Fitter",
       "category": "Trades",
@@ -28994,31 +29059,6 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5999906414"
-      }
-    },
-    {
-      "id": "adzuna:5984614521",
-      "title": "Plumbing Tradesman",
-      "category": "Other",
-      "employmentType": null,
-      "employer": "O'Brien Plumbing",
-      "location": {
-        "city": "Bundaberg East",
-        "state": "QLD",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-12-01T23:54:57.000Z",
-      "firstSeenAt": "2026-12-02T09:42:19.380Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Enjoy job security with the successful and growing O'Brien Group Attractive and rewarding salary Great opportunities to utilize your leadership skills and progress your career This is a great opportunity for a Plumbing Tradesperson to join a highly motivated customer focused team. You will liaise wi",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5984614521"
       }
     },
     {
@@ -29314,6 +29354,31 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5983333196"
+      }
+    },
+    {
+      "id": "adzuna:6007474839",
+      "title": "Maintenance Plumber",
+      "category": "Trades",
+      "employmentType": "full_time",
+      "employer": "O'Brien Electrical and Plumbing",
+      "location": {
+        "city": "Rowville",
+        "state": "VIC",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-17T12:18:56.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "O’Brien Electrical and Plumbing Rowville is seeking a qualified and reliable Maintenance Plumber to join our growing team on a full-time basis. The successful candidate will be responsible for carrying out a range of plumbing maintenance, repairs, and installation work across residential, commercial",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/6007474839"
       }
     },
     {
@@ -29962,6 +30027,36 @@
       }
     },
     {
+      "id": "adzuna:6007408635",
+      "title": "Child Care Worker / Child Care Educator",
+      "category": "Childcare",
+      "employmentType": "full_time",
+      "employer": "El Sali Business Groups Pty Ltd",
+      "location": {
+        "city": "Southport",
+        "state": "QLD",
+        "postcode": null
+      },
+      "pay": {
+        "min": 80000,
+        "max": 85000,
+        "period": "year",
+        "currency": "AUD"
+      },
+      "postedAt": "2026-12-17T11:44:14.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Position Title: Child Care Worker / Child Care Educator Employer: Farmhouse Early Learning & Kindergarten (El Sali Business Groups Pty Ltd) Employment Type: Full-time Location: Southport QLD 4215, Australia About the Company El Sali Business Groups Pty Ltd, trading as Farmhouse Early Learning & Kind",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/6007408635"
+      }
+    },
+    {
       "id": "adzuna:5974334839",
       "title": "Childcare Educator (Cert III) - Part time | Biyala Kindergarten",
       "category": "Childcare",
@@ -30084,6 +30179,36 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/6001178806"
+      }
+    },
+    {
+      "id": "adzuna:6003934717",
+      "title": "Passionate ALLIED HEALTH ASSISTANT Wanting to Make a Difference - Childcare Educators/Disability Support Workers Welcome",
+      "category": "Childcare",
+      "employmentType": "contract",
+      "employer": "Succeed Healthcare Solutions Pty Ltd",
+      "location": {
+        "city": "Kosciuszko National Park",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": {
+        "min": 70116,
+        "max": 70116,
+        "period": "year",
+        "currency": "AUD"
+      },
+      "postedAt": "2026-12-15T04:35:40.000Z",
+      "firstSeenAt": "2026-12-14T23:49:27.489Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "This role offers a supported entry into private practice, allowing you to learn the ropes so you end up loving private practice as much as we do. You will spend your work time with a team of like-minded individuals, all banding together to make a difference, as well as working independently. With us",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/6003934717"
       }
     },
     {
@@ -30234,36 +30359,6 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/6003934715"
-      }
-    },
-    {
-      "id": "adzuna:6003934717",
-      "title": "Passionate ALLIED HEALTH ASSISTANT Wanting to Make a Difference - Childcare Educators/Disability Support Workers Welcome",
-      "category": "Childcare",
-      "employmentType": "contract",
-      "employer": "Succeed Healthcare Solutions Pty Ltd",
-      "location": {
-        "city": "Kosciuszko National Park",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": {
-        "min": 70116,
-        "max": 70116,
-        "period": "year",
-        "currency": "AUD"
-      },
-      "postedAt": "2026-12-15T04:35:40.000Z",
-      "firstSeenAt": "2026-12-14T23:49:27.489Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "This role offers a supported entry into private practice, allowing you to learn the ropes so you end up loving private practice as much as we do. You will spend your work time with a team of like-minded individuals, all banding together to make a difference, as well as working independently. With us",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/6003934717"
       }
     },
     {
@@ -30482,36 +30577,6 @@
       }
     },
     {
-      "id": "adzuna:5986364731",
-      "title": "Early Childhood Teacher",
-      "category": "Childcare",
-      "employmentType": "full_time",
-      "employer": "Guardian Childcare & Education",
-      "location": {
-        "city": "Sydney",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": {
-        "min": 79499,
-        "max": 79499,
-        "period": "year",
-        "currency": "AUD"
-      },
-      "postedAt": "2026-12-03T01:10:12.000Z",
-      "firstSeenAt": "2026-11-22T22:56:00.740Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "At Guardian, childcare is more than a job Are you passionate about supporting young children to discover, explore, and learn as they grow into themselves through quality and innovative education programs? Have you worked hard to convert your passion into professional skills and want to make a meanin",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5986364731"
-      }
-    },
-    {
       "id": "adzuna:5978431138",
       "title": "Educational Leader",
       "category": "Childcare",
@@ -30539,6 +30604,36 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5978431138"
+      }
+    },
+    {
+      "id": "adzuna:5986364731",
+      "title": "Early Childhood Teacher",
+      "category": "Childcare",
+      "employmentType": "full_time",
+      "employer": "Guardian Childcare & Education",
+      "location": {
+        "city": "Sydney",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": {
+        "min": 79499,
+        "max": 79499,
+        "period": "year",
+        "currency": "AUD"
+      },
+      "postedAt": "2026-12-03T01:10:12.000Z",
+      "firstSeenAt": "2026-11-22T22:56:00.740Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "At Guardian, childcare is more than a job Are you passionate about supporting young children to discover, explore, and learn as they grow into themselves through quality and innovative education programs? Have you worked hard to convert your passion into professional skills and want to make a meanin",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5986364731"
       }
     },
     {
@@ -30869,36 +30964,6 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5973119892"
-      }
-    },
-    {
-      "id": "adzuna:5991226237",
-      "title": "Casual Long Day Care and OSHC Educators - Penrith",
-      "category": "Childcare",
-      "employmentType": "part_time",
-      "employer": "Save Our Service",
-      "location": {
-        "city": "South Penrith",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": {
-        "min": 83200,
-        "max": 93600,
-        "period": "year",
-        "currency": "AUD"
-      },
-      "postedAt": "2026-12-06T01:16:32.000Z",
-      "firstSeenAt": "2026-12-06T23:43:22.189Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Casual Childcare & OSHC Educators – Penrith, NSW Save Our Service is looking for passionate, reliable and enthusiastic Casual Childcare Educators and OSHC Educators across the Penrith area! Are you looking for flexible casual work where you can make a difference in children's lives? We want to hear ",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5991226237"
       }
     },
     {
@@ -31512,6 +31577,36 @@
       }
     },
     {
+      "id": "adzuna:5989689447",
+      "title": "Room Leader",
+      "category": "Childcare",
+      "employmentType": "full_time",
+      "employer": "Guardian Childcare & Education",
+      "location": {
+        "city": "Marrickville",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": {
+        "min": 38,
+        "max": 42,
+        "period": "hour",
+        "currency": "AUD"
+      },
+      "postedAt": "2026-12-05T01:13:02.000Z",
+      "firstSeenAt": "2026-12-11T22:37:43.507Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Bring learning to life. Inspire young minds. Support every child to thrive with Guardian. We believe every child has their own strengths, interests and potential – and great teachers take the time to understand what makes each child unique. As an Early Childhood Teacher, you’ll create meaningful lea",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5989689447"
+      }
+    },
+    {
       "id": "adzuna:5967996349",
       "title": "Educator",
       "category": "Other",
@@ -31739,36 +31834,6 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5994826645"
-      }
-    },
-    {
-      "id": "adzuna:5989689447",
-      "title": "Room Leader",
-      "category": "Childcare",
-      "employmentType": "full_time",
-      "employer": "Guardian Childcare & Education",
-      "location": {
-        "city": "Marrickville",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": {
-        "min": 38,
-        "max": 42,
-        "period": "hour",
-        "currency": "AUD"
-      },
-      "postedAt": "2026-12-05T01:13:02.000Z",
-      "firstSeenAt": "2026-12-11T22:37:43.507Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Bring learning to life. Inspire young minds. Support every child to thrive with Guardian. We believe every child has their own strengths, interests and potential – and great teachers take the time to understand what makes each child unique. As an Early Childhood Teacher, you’ll create meaningful lea",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5989689447"
       }
     },
     {
@@ -32362,6 +32427,31 @@
       }
     },
     {
+      "id": "adzuna:5978757715",
+      "title": "OSHC Coordinator - New Service - Brooklyn Park - Launching Feb / March 2027",
+      "category": "Childcare",
+      "employmentType": null,
+      "employer": "Junior Adventures Group",
+      "location": {
+        "city": "Brooklyn Park",
+        "state": "SA",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-11-26T06:38:01.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Job Description OSHC Coordinator | New Service Launch | Brooklyn Park | Feb/March 2027 Are you ready to Launch Something Amazing? A brand-new OSHC service is coming to Brooklyn Park , and we're looking for a passionate leader to bring it to life. This is your chance to do more than step into an exis",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5978757715"
+      }
+    },
+    {
       "id": "adzuna:5978430126",
       "title": "Au Pair in the UK - Experienced Au Pair West London - Jan/Feb Start",
       "category": "Childcare",
@@ -32617,31 +32707,6 @@
       }
     },
     {
-      "id": "adzuna:5971529713",
-      "title": "DoorDash Shopper - Delivery Driver",
-      "category": "Driving",
-      "employmentType": "part_time",
-      "employer": "Doordash",
-      "location": {
-        "city": "Kotara South",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-19T22:31:20.000Z",
-      "firstSeenAt": "2026-12-16T20:32:51.654Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/5971529713?se=-GB0BZD58RGl7Jk4ruVApA&v=753470BA9332A3AD816D5DC6D45C865D4D15D60E"
-      }
-    },
-    {
       "id": "adzuna:5971529938",
       "title": "DoorDash Shopper - Delivery Driver",
       "category": "Driving",
@@ -32663,132 +32728,7 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/5971529938?se=-GB0BZD58RGl7Jk4ruVApA&v=6DB9378F096B115F636FE6A420427CF346E1954D"
-      }
-    },
-    {
-      "id": "adzuna:5972025917",
-      "title": "DoorDash Shopper - Delivery Driver",
-      "category": "Driving",
-      "employmentType": "part_time",
-      "employer": "Doordash",
-      "location": {
-        "city": "Kotara",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-20T06:46:57.000Z",
-      "firstSeenAt": "2026-12-16T20:32:51.654Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/5972025917?se=-GB0BZD58RGl7Jk4ruVApA&v=65A5BC4E17F317AEE4CC23AD99BB59BC82E8FB9E"
-      }
-    },
-    {
-      "id": "adzuna:6006908272",
-      "title": "DoorDash Shopper - Delivery Driver",
-      "category": "Driving",
-      "employmentType": "part_time",
-      "employer": "Doordash",
-      "location": {
-        "city": "Rosa Brook",
-        "state": "WA",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-12-17T03:33:30.000Z",
-      "firstSeenAt": "2026-12-16T20:32:51.654Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/6006908272?se=-GB0BZD58RGl7Jk4ruVApA&v=5478B18D3063A3EA435C40EE1EDD993A15E65278"
-      }
-    },
-    {
-      "id": "adzuna:6006908273",
-      "title": "DoorDash Shopper - Delivery Driver",
-      "category": "Driving",
-      "employmentType": "part_time",
-      "employer": "Doordash",
-      "location": {
-        "city": "Prevelly",
-        "state": "WA",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-12-17T03:33:31.000Z",
-      "firstSeenAt": "2026-12-16T20:32:51.654Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/6006908273?se=-GB0BZD58RGl7Jk4ruVApA&v=822CCF22AE582847072967E6ACFC80F6F6D0159E"
-      }
-    },
-    {
-      "id": "adzuna:5988225811",
-      "title": "DoorDash Shopper - Delivery Driver",
-      "category": "Driving",
-      "employmentType": "part_time",
-      "employer": "Doordash",
-      "location": {
-        "city": "Australia",
-        "state": null,
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-12-04T03:05:40.000Z",
-      "firstSeenAt": "2026-12-16T20:32:51.654Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/5988225811?se=-GB0BZD58RGl7Jk4ruVApA&v=791F6E91AFDB6B90C5A1FEF63338D4EE1C5C173D"
-      }
-    },
-    {
-      "id": "adzuna:6006908740",
-      "title": "DoorDash Shopper - Delivery Driver",
-      "category": "Driving",
-      "employmentType": "part_time",
-      "employer": "Doordash",
-      "location": {
-        "city": "Rosa Glen",
-        "state": "WA",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-12-17T03:33:57.000Z",
-      "firstSeenAt": "2026-12-16T20:32:51.654Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/6006908740?se=-GB0BZD58RGl7Jk4ruVApA&v=93F17F5AC796BB6D65BF83A88AE5AC1598EA9876"
+        "url": "https://www.adzuna.com.au/land/ad/5971529938?se=rO9a9Mz58RGdMLHS8Wu_gw&v=6DB9378F096B115F636FE6A420427CF346E1954D"
       }
     },
     {
@@ -32813,7 +32753,157 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/6006908755?se=-GB0BZD58RGl7Jk4ruVApA&v=948A43E74213A328846619F6DED70C3592870DA7"
+        "url": "https://www.adzuna.com.au/land/ad/6006908755?se=rO9a9Mz58RGdMLHS8Wu_gw&v=948A43E74213A328846619F6DED70C3592870DA7"
+      }
+    },
+    {
+      "id": "adzuna:6006908272",
+      "title": "DoorDash Shopper - Delivery Driver",
+      "category": "Driving",
+      "employmentType": "part_time",
+      "employer": "Doordash",
+      "location": {
+        "city": "Rosa Brook",
+        "state": "WA",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-17T03:33:30.000Z",
+      "firstSeenAt": "2026-12-16T20:32:51.654Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/land/ad/6006908272?se=rO9a9Mz58RGdMLHS8Wu_gw&v=5478B18D3063A3EA435C40EE1EDD993A15E65278"
+      }
+    },
+    {
+      "id": "adzuna:6006908273",
+      "title": "DoorDash Shopper - Delivery Driver",
+      "category": "Driving",
+      "employmentType": "part_time",
+      "employer": "Doordash",
+      "location": {
+        "city": "Prevelly",
+        "state": "WA",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-17T03:33:31.000Z",
+      "firstSeenAt": "2026-12-16T20:32:51.654Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/land/ad/6006908273?se=rO9a9Mz58RGdMLHS8Wu_gw&v=822CCF22AE582847072967E6ACFC80F6F6D0159E"
+      }
+    },
+    {
+      "id": "adzuna:5988225811",
+      "title": "DoorDash Shopper - Delivery Driver",
+      "category": "Driving",
+      "employmentType": "part_time",
+      "employer": "Doordash",
+      "location": {
+        "city": "Australia",
+        "state": null,
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-04T03:05:40.000Z",
+      "firstSeenAt": "2026-12-16T20:32:51.654Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/land/ad/5988225811?se=rO9a9Mz58RGdMLHS8Wu_gw&v=791F6E91AFDB6B90C5A1FEF63338D4EE1C5C173D"
+      }
+    },
+    {
+      "id": "adzuna:5971529713",
+      "title": "DoorDash Shopper - Delivery Driver",
+      "category": "Driving",
+      "employmentType": "part_time",
+      "employer": "Doordash",
+      "location": {
+        "city": "Kotara South",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-11-19T22:31:20.000Z",
+      "firstSeenAt": "2026-12-16T20:32:51.654Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/land/ad/5971529713?se=rO9a9Mz58RGdMLHS8Wu_gw&v=753470BA9332A3AD816D5DC6D45C865D4D15D60E"
+      }
+    },
+    {
+      "id": "adzuna:5972025917",
+      "title": "DoorDash Shopper - Delivery Driver",
+      "category": "Driving",
+      "employmentType": "part_time",
+      "employer": "Doordash",
+      "location": {
+        "city": "Kotara",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-11-20T06:46:57.000Z",
+      "firstSeenAt": "2026-12-16T20:32:51.654Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/land/ad/5972025917?se=rO9a9Mz58RGdMLHS8Wu_gw&v=65A5BC4E17F317AEE4CC23AD99BB59BC82E8FB9E"
+      }
+    },
+    {
+      "id": "adzuna:6006908740",
+      "title": "DoorDash Shopper - Delivery Driver",
+      "category": "Driving",
+      "employmentType": "part_time",
+      "employer": "Doordash",
+      "location": {
+        "city": "Rosa Glen",
+        "state": "WA",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-17T03:33:57.000Z",
+      "firstSeenAt": "2026-12-16T20:32:51.654Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/land/ad/6006908740?se=rO9a9Mz58RGdMLHS8Wu_gw&v=93F17F5AC796BB6D65BF83A88AE5AC1598EA9876"
       }
     },
     {
@@ -32838,32 +32928,7 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/5978249741?se=-GB0BZD58RGl7Jk4ruVApA&v=629D46A2A5D4BD4078AF808E062F9B1F683C93E4"
-      }
-    },
-    {
-      "id": "adzuna:5971528037",
-      "title": "Grocery Delivery Driver - Flexible hours & earnings",
-      "category": "Driving",
-      "employmentType": "part_time",
-      "employer": "Doordash",
-      "location": {
-        "city": "Kotara South",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-19T22:29:49.000Z",
-      "firstSeenAt": "2026-12-16T20:32:51.654Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/5971528037?se=-GB0BZD58RGl7Jk4ruVApA&v=4BD05D5D1A844DF43E1F56874D0A7DC9C6BFDF82"
+        "url": "https://www.adzuna.com.au/land/ad/5978249741?se=rO9a9Mz58RGdMLHS8Wu_gw&v=629D46A2A5D4BD4078AF808E062F9B1F683C93E4"
       }
     },
     {
@@ -32888,22 +32953,22 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/6006325727?se=-GB0BZD58RGl7Jk4ruVApA&v=8BAB101481C709D5BE1DD6915C22579B7C7FA41F"
+        "url": "https://www.adzuna.com.au/land/ad/6006325727?se=rO9a9Mz58RGdMLHS8Wu_gw&v=8BAB101481C709D5BE1DD6915C22579B7C7FA41F"
       }
     },
     {
-      "id": "adzuna:6006908276",
+      "id": "adzuna:5971528037",
       "title": "Grocery Delivery Driver - Flexible hours & earnings",
       "category": "Driving",
       "employmentType": "part_time",
       "employer": "Doordash",
       "location": {
-        "city": "Rosa Glen",
-        "state": "WA",
+        "city": "Kotara South",
+        "state": "NSW",
         "postcode": null
       },
       "pay": null,
-      "postedAt": "2026-12-17T03:33:32.000Z",
+      "postedAt": "2026-11-19T22:29:49.000Z",
       "firstSeenAt": "2026-12-16T20:32:51.654Z",
       "regionalWork": {
         "417": "unlikely",
@@ -32913,7 +32978,7 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/6006908276?se=-GB0BZD58RGl7Jk4ruVApA&v=2FEA07863A8846171E91796BC6C5E576B137998A"
+        "url": "https://www.adzuna.com.au/land/ad/5971528037?se=rO9a9Mz58RGdMLHS8Wu_gw&v=4BD05D5D1A844DF43E1F56874D0A7DC9C6BFDF82"
       }
     },
     {
@@ -32938,7 +33003,32 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/6006908053?se=-GB0BZD58RGl7Jk4ruVApA&v=E8EE7219FFE9529417F6A4BC2751E6D2A9D4EE60"
+        "url": "https://www.adzuna.com.au/land/ad/6006908053?se=rO9a9Mz58RGdMLHS8Wu_gw&v=E8EE7219FFE9529417F6A4BC2751E6D2A9D4EE60"
+      }
+    },
+    {
+      "id": "adzuna:6006908276",
+      "title": "Grocery Delivery Driver - Flexible hours & earnings",
+      "category": "Driving",
+      "employmentType": "part_time",
+      "employer": "Doordash",
+      "location": {
+        "city": "Rosa Glen",
+        "state": "WA",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-17T03:33:32.000Z",
+      "firstSeenAt": "2026-12-16T20:32:51.654Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/land/ad/6006908276?se=rO9a9Mz58RGdMLHS8Wu_gw&v=2FEA07863A8846171E91796BC6C5E576B137998A"
       }
     },
     {
@@ -32963,7 +33053,7 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/6006908269?se=-GB0BZD58RGl7Jk4ruVApA&v=25178EED2C2396698F671C5752D1327E32AC20EB"
+        "url": "https://www.adzuna.com.au/land/ad/6006908269?se=rO9a9Mz58RGdMLHS8Wu_gw&v=25178EED2C2396698F671C5752D1327E32AC20EB"
       }
     },
     {
@@ -32988,157 +33078,7 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/6006908277?se=-GB0BZD58RGl7Jk4ruVApA&v=05DA7E92F9EA9DC21B97EB29B367993A06A11393"
-      }
-    },
-    {
-      "id": "adzuna:5971528038",
-      "title": "Delivery Driver / Shopper - Earn when you want",
-      "category": "Driving",
-      "employmentType": "part_time",
-      "employer": "Doordash",
-      "location": {
-        "city": "Kotara South",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-19T22:29:50.000Z",
-      "firstSeenAt": "2026-12-16T20:32:51.654Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/5971528038?se=-GB0BZD58RGl7Jk4ruVApA&v=7FB87659322CD84CD19A712C67ED5B2078214327"
-      }
-    },
-    {
-      "id": "adzuna:5971528104",
-      "title": "Delivery Driver / Shopper - Earn when you want",
-      "category": "Driving",
-      "employmentType": "part_time",
-      "employer": "Doordash",
-      "location": {
-        "city": "Caboolture South",
-        "state": "QLD",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-19T22:29:58.000Z",
-      "firstSeenAt": "2026-12-16T20:32:51.654Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/5971528104?se=-GB0BZD58RGl7Jk4ruVApA&v=C4467D5582E57105A0D63DE3A9FA13C213A2CFB2"
-      }
-    },
-    {
-      "id": "adzuna:6006908268",
-      "title": "Delivery Driver / Shopper - Earn when you want",
-      "category": "Driving",
-      "employmentType": "part_time",
-      "employer": "Doordash",
-      "location": {
-        "city": "Prevelly",
-        "state": "WA",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-12-17T03:33:28.000Z",
-      "firstSeenAt": "2026-12-16T20:32:51.654Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/6006908268?se=-GB0BZD58RGl7Jk4ruVApA&v=AE1C537D7002795AC554749E8E5E7B41FB85DE26"
-      }
-    },
-    {
-      "id": "adzuna:6006908056",
-      "title": "Delivery Driver / Shopper - Earn when you want",
-      "category": "Driving",
-      "employmentType": "part_time",
-      "employer": "Doordash",
-      "location": {
-        "city": "Rosa Glen",
-        "state": "WA",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-12-17T03:33:07.000Z",
-      "firstSeenAt": "2026-12-16T20:32:51.654Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/6006908056?se=-GB0BZD58RGl7Jk4ruVApA&v=FC03359A9B43205B652DB390C6A7FF02F8166C64"
-      }
-    },
-    {
-      "id": "adzuna:6006908287",
-      "title": "Delivery Driver / Shopper - Earn when you want",
-      "category": "Driving",
-      "employmentType": "part_time",
-      "employer": "Doordash",
-      "location": {
-        "city": "Rosa Brook",
-        "state": "WA",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-12-17T03:33:38.000Z",
-      "firstSeenAt": "2026-12-16T20:32:51.654Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/6006908287?se=-GB0BZD58RGl7Jk4ruVApA&v=53B895B70B3C2638A55CCD0DD0AA371FA7213953"
-      }
-    },
-    {
-      "id": "adzuna:6006908271",
-      "title": "Delivery Driver / Shopper - Earn when you want",
-      "category": "Driving",
-      "employmentType": "part_time",
-      "employer": "Doordash",
-      "location": {
-        "city": "Margaret River",
-        "state": "WA",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-12-17T03:33:30.000Z",
-      "firstSeenAt": "2026-12-16T20:32:51.654Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/6006908271?se=-GB0BZD58RGl7Jk4ruVApA&v=0630B3D6BEC19E4B3C90696E295EE64CB78BBF7A"
+        "url": "https://www.adzuna.com.au/land/ad/6006908277?se=rO9a9Mz58RGdMLHS8Wu_gw&v=05DA7E92F9EA9DC21B97EB29B367993A06A11393"
       }
     },
     {
@@ -33163,7 +33103,157 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/5991646077?se=-GB0BZD58RGl7Jk4ruVApA&v=607EF1F49157D1AD6F15F85496C42827B00C6772"
+        "url": "https://www.adzuna.com.au/land/ad/5991646077?se=rO9a9Mz58RGdMLHS8Wu_gw&v=607EF1F49157D1AD6F15F85496C42827B00C6772"
+      }
+    },
+    {
+      "id": "adzuna:6006908287",
+      "title": "Delivery Driver / Shopper - Earn when you want",
+      "category": "Driving",
+      "employmentType": "part_time",
+      "employer": "Doordash",
+      "location": {
+        "city": "Rosa Brook",
+        "state": "WA",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-17T03:33:38.000Z",
+      "firstSeenAt": "2026-12-16T20:32:51.654Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/land/ad/6006908287?se=rO9a9Mz58RGdMLHS8Wu_gw&v=53B895B70B3C2638A55CCD0DD0AA371FA7213953"
+      }
+    },
+    {
+      "id": "adzuna:6006908271",
+      "title": "Delivery Driver / Shopper - Earn when you want",
+      "category": "Driving",
+      "employmentType": "part_time",
+      "employer": "Doordash",
+      "location": {
+        "city": "Margaret River",
+        "state": "WA",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-17T03:33:30.000Z",
+      "firstSeenAt": "2026-12-16T20:32:51.654Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/land/ad/6006908271?se=rO9a9Mz58RGdMLHS8Wu_gw&v=0630B3D6BEC19E4B3C90696E295EE64CB78BBF7A"
+      }
+    },
+    {
+      "id": "adzuna:5971790785",
+      "title": "Delivery Driver / Shopper - Earn when you want",
+      "category": "Driving",
+      "employmentType": "part_time",
+      "employer": "Doordash",
+      "location": {
+        "city": "Cundletown",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-11-20T02:30:14.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/land/ad/5971790785?se=rO9a9Mz58RGdMLHS8Wu_gw&v=156720C8ACD45F7FAB087EBACF8FB5301FAC4D22"
+      }
+    },
+    {
+      "id": "adzuna:6006908268",
+      "title": "Delivery Driver / Shopper - Earn when you want",
+      "category": "Driving",
+      "employmentType": "part_time",
+      "employer": "Doordash",
+      "location": {
+        "city": "Prevelly",
+        "state": "WA",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-17T03:33:28.000Z",
+      "firstSeenAt": "2026-12-16T20:32:51.654Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/land/ad/6006908268?se=rO9a9Mz58RGdMLHS8Wu_gw&v=AE1C537D7002795AC554749E8E5E7B41FB85DE26"
+      }
+    },
+    {
+      "id": "adzuna:5971528104",
+      "title": "Delivery Driver / Shopper - Earn when you want",
+      "category": "Driving",
+      "employmentType": "part_time",
+      "employer": "Doordash",
+      "location": {
+        "city": "Caboolture South",
+        "state": "QLD",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-11-19T22:29:58.000Z",
+      "firstSeenAt": "2026-12-16T20:32:51.654Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/land/ad/5971528104?se=rO9a9Mz58RGdMLHS8Wu_gw&v=C4467D5582E57105A0D63DE3A9FA13C213A2CFB2"
+      }
+    },
+    {
+      "id": "adzuna:6006908056",
+      "title": "Delivery Driver / Shopper - Earn when you want",
+      "category": "Driving",
+      "employmentType": "part_time",
+      "employer": "Doordash",
+      "location": {
+        "city": "Rosa Glen",
+        "state": "WA",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-17T03:33:07.000Z",
+      "firstSeenAt": "2026-12-16T20:32:51.654Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Shop & Deliver with DoorDash! Turn your shopping skills into a flexible way to earn income. As a Shopper with DoorDash, you can deliver groceries, convenience, retail, alcohol, and more–earning on your schedule while helping customers get what they need. Unlock more earnings by staying active during",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/land/ad/6006908056?se=rO9a9Mz58RGdMLHS8Wu_gw&v=FC03359A9B43205B652DB390C6A7FF02F8166C64"
       }
     },
     {
@@ -33649,31 +33739,6 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/6005351173"
-      }
-    },
-    {
-      "id": "adzuna:5967961293",
-      "title": "Delivery Driver",
-      "category": "Driving",
-      "employmentType": null,
-      "employer": "Dominos Pizza Enterprises",
-      "location": {
-        "city": "Port Macquarie",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-17T03:33:10.000Z",
-      "firstSeenAt": "2026-12-14T23:49:27.489Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "If you're craving to be part of the most cutting-edge pizza squad in Australia and New Zealand, you're in the perfect spot! Whether you're after a chill gig for some extra cash or looking to kickstart a 'pizza-powered' career, your chance to dive into the world of Domino's and experience the hype of",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5967961293"
       }
     },
     {
@@ -34342,7 +34407,7 @@
       }
     },
     {
-      "id": "adzuna:5982947020",
+      "id": "adzuna:5987148766",
       "title": "Delivery Driver - Rockhampton",
       "category": "Driving",
       "employmentType": "full_time",
@@ -34358,7 +34423,7 @@
         "period": "hour",
         "currency": "AUD"
       },
-      "postedAt": "2026-11-30T14:20:20.000Z",
+      "postedAt": "2026-12-03T14:21:19.000Z",
       "firstSeenAt": "2026-12-14T23:49:27.489Z",
       "regionalWork": {
         "417": "unlikely",
@@ -34368,7 +34433,7 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5982947020"
+        "url": "https://www.adzuna.com.au/details/5987148766"
       }
     },
     {
@@ -34757,6 +34822,31 @@
       }
     },
     {
+      "id": "adzuna:5983333179",
+      "title": "Customer Delivery Driver",
+      "category": "Driving",
+      "employmentType": null,
+      "employer": "dnata catering and retail",
+      "location": {
+        "city": "Perth Airport",
+        "state": "WA",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-11-30T23:47:12.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Start your journey with dnata catering & retail, where the sky is the limit! About Us Part of the Emirates Group, dnata catering & retail is Australia’s leading inflight catering and retail partner. We support many of the world’s most recognised airlines, delivering awardwinning meals and exceptiona",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5983333179"
+      }
+    },
+    {
       "id": "adzuna:5976838829",
       "title": "Truck Driver HR",
       "category": "Driving",
@@ -34894,6 +34984,31 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5995399146"
+      }
+    },
+    {
+      "id": "adzuna:6007474755",
+      "title": "HR Truck Driver At Brisbane Airport",
+      "category": "Driving",
+      "employmentType": "full_time",
+      "employer": "Talent Acquisition Group",
+      "location": {
+        "city": "Australia",
+        "state": null,
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-17T12:18:55.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Work at a major aviation hub. Join a respected catering company. Enhance your truck driving skills. Be part of a valued, efficient team. Secure a role in a growing field. Become an HR Truck Driver at the airport for an aviation catering company. Join the Aviation Catering Team as an HR Truck Driver!",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/6007474755"
       }
     },
     {
@@ -35404,36 +35519,6 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5998963191"
-      }
-    },
-    {
-      "id": "adzuna:5972315928",
-      "title": "HR Truck Driver - Mackay",
-      "category": "Driving",
-      "employmentType": "full_time",
-      "employer": "Achieve Group",
-      "location": {
-        "city": "Paget",
-        "state": "QLD",
-        "postcode": null
-      },
-      "pay": {
-        "min": null,
-        "max": 81120,
-        "period": "year",
-        "currency": "AUD"
-      },
-      "postedAt": "2026-11-20T14:16:44.000Z",
-      "firstSeenAt": "2026-11-20T06:07:52.629Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "HR Truck Driver – Mackay, QLD Ongoing Work | Minimum 38 Hours Per Week | Monday to Friday Rotating Saturday Achieve Group is seeking a reliable and experienced HR Truck Driver for an ongoing opportunity based in Mackay. This role offers a mix of local deliveries, freight handling and warehouse dutie",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5972315928"
       }
     },
     {
@@ -36089,6 +36174,36 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5970230280"
+      }
+    },
+    {
+      "id": "adzuna:6007166526",
+      "title": "Truck Driver",
+      "category": "Driving",
+      "employmentType": "full_time",
+      "employer": "Australian Paralegal Services Pty",
+      "location": {
+        "city": "Narngulu",
+        "state": "WA",
+        "postcode": null
+      },
+      "pay": {
+        "min": 100000,
+        "max": 110000,
+        "period": "year",
+        "currency": "AUD"
+      },
+      "postedAt": "2026-12-17T07:23:32.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Position Description Truck Driver (2 Positions Available) Truck Driver (ANZSCO Code 733111) Salary: AUD $100,000–110,000 per annum plus Superannuation, depending on skills and experience. Work Location: 719 Edward Rd, Narngulu WA 6532 Job Published: 15 December 2026 Applications Close: 16 January 20",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/6007166526"
       }
     },
     {
@@ -38762,31 +38877,6 @@
       }
     },
     {
-      "id": "adzuna:5983549332",
-      "title": "Retail Sales Assistant- St Agnes (Casual)",
-      "category": "Sales",
-      "employmentType": "part_time",
-      "employer": "Resmed",
-      "location": {
-        "city": "South Australia",
-        "state": "SA",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-12-01T05:50:10.000Z",
-      "firstSeenAt": "2026-12-15T17:29:46.029Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Casual Role (16 hours) Monday - Friday role with availability to work on weekends Training provided About the business ResMed pioneers innovative solutions that treat and keep people out of the hospital, empowering them to live healthier, higher-quality lives. Our cloud-connected medical devices tra",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5983549332"
-      }
-    },
-    {
       "id": "adzuna:5971087028",
       "title": "Part Time Retail Sales Assistant - Epping",
       "category": "Sales",
@@ -38908,32 +38998,7 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/5979362950?se=yoliDZD58RGdMLHS8Wu_gw&v=123441C1F52CBFE6466D40EB20FA0E583F7F997D"
-      }
-    },
-    {
-      "id": "adzuna:5982761202",
-      "title": "Customer Service Desk (Customer Service Desk)",
-      "category": "Sales",
-      "employmentType": "full_time",
-      "employer": "Glad Academy",
-      "location": {
-        "city": "Perth",
-        "state": "WA",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-30T04:40:17.000Z",
-      "firstSeenAt": "2026-11-29T23:27:57.412Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Introduction About Us: With over 36 years’ experience, Glad Group is positioned as a leader in the delivery of integrated property services across Australia. Description Primary Purpose We’re looking for a highly motivated individual who is passionate about providing exceptional customer service, an",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5982761202"
+        "url": "https://www.adzuna.com.au/land/ad/5979362950?se=BB2a-Mz58RGgv71SbF_6Zw&v=123441C1F52CBFE6466D40EB20FA0E583F7F997D"
       }
     },
     {
@@ -40247,31 +40312,6 @@
       }
     },
     {
-      "id": "adzuna:5968637552",
-      "title": "Customer Service Assistant",
-      "category": "Sales",
-      "employmentType": "part_time",
-      "employer": "Harvey Norman",
-      "location": {
-        "city": "New South Wales",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-17T16:28:16.000Z",
-      "firstSeenAt": "2026-11-26T15:58:16.933Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Discover a great place to work at Harvey Norman - an Australian Retail icon in the home and lifestyle space. The Harvey Norman Tamworth Electrical Team is seeking a passionate, customer service focused Christmas Casual to join them in delivering Great Service, Always! to their customers. Contributin",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5968637552"
-      }
-    },
-    {
       "id": "adzuna:5973082472",
       "title": "Customer Service Representative",
       "category": "Sales",
@@ -40397,31 +40437,6 @@
       }
     },
     {
-      "id": "adzuna:5971264933",
-      "title": "Customer Service Supervisor",
-      "category": "Sales",
-      "employmentType": "full_time",
-      "employer": "SB HR Solutions Pty",
-      "location": {
-        "city": "Glendenning",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-19T18:35:33.000Z",
-      "firstSeenAt": "2026-11-26T15:58:16.933Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Location: Glendenning, NSW Employment Type: Full-time, Permanent At a Glance Lead a small, close-knit Customer Service team Make your mark as we modernise our systems and processes Room to grow your career as the business expands About the Role Steel Builders is growing, and we're looking for a Cust",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5971264933"
-      }
-    },
-    {
       "id": "adzuna:5973904397",
       "title": "Customer Service Manager",
       "category": "Sales",
@@ -40444,6 +40459,31 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5973904397"
+      }
+    },
+    {
+      "id": "adzuna:5971264933",
+      "title": "Customer Service Supervisor",
+      "category": "Sales",
+      "employmentType": "full_time",
+      "employer": "SB HR Solutions Pty",
+      "location": {
+        "city": "Glendenning",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-11-19T18:35:33.000Z",
+      "firstSeenAt": "2026-11-26T15:58:16.933Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Location: Glendenning, NSW Employment Type: Full-time, Permanent At a Glance Lead a small, close-knit Customer Service team Make your mark as we modernise our systems and processes Room to grow your career as the business expands About the Role Steel Builders is growing, and we're looking for a Cust",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5971264933"
       }
     },
     {
@@ -40604,36 +40644,6 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5991318384"
-      }
-    },
-    {
-      "id": "adzuna:5967969418",
-      "title": "Customer Service Specialist",
-      "category": "Sales",
-      "employmentType": "full_time",
-      "employer": "Billing + Ellis",
-      "location": {
-        "city": "Australia",
-        "state": null,
-        "postcode": null
-      },
-      "pay": {
-        "min": 65000,
-        "max": 95000,
-        "period": "year",
-        "currency": "AUD"
-      },
-      "postedAt": "2026-11-17T03:40:28.000Z",
-      "firstSeenAt": "2026-11-27T15:46:46.127Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Billings Ellis is a leading accounting firm in South Melbourne, dedicated to offering expert financial services with a focus on innovation and excellence. As we expand our offerings to include cryptocurrency management, we are looking for a skilled Customer Service Specialist to help manage and supp",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5967969418"
       }
     },
     {
@@ -41174,31 +41184,6 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/6001577598"
-      }
-    },
-    {
-      "id": "adzuna:5991440862",
-      "title": "Customer Service Consultant",
-      "category": "Sales",
-      "employmentType": "full_time",
-      "employer": "MedHealth",
-      "location": {
-        "city": "Sydney",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-12-06T06:07:11.000Z",
-      "firstSeenAt": "2026-12-14T02:52:02.942Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Company Description Medilaw is seeking an experienced and customer-focused professional to join our growing team as a Customer Service Consultant. In this fast-paced and rewarding role, you will be the first point of contact for clients, patients, insurers, legal representatives and medical speciali",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5991440862"
       }
     },
     {
@@ -41852,31 +41837,6 @@
       }
     },
     {
-      "id": "adzuna:5978757725",
-      "title": "Guest Service Agent - Full Time",
-      "category": "Hospitality",
-      "employmentType": null,
-      "employer": "M GALLERY",
-      "location": {
-        "city": "Sydney",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-26T06:38:01.000Z",
-      "firstSeenAt": "2026-11-26T15:58:16.933Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Job Description As a Guest Service Agent , you'll be responsible for delivering warm, personalised service from arrival through to departure. You'll ensure every guest enjoys a seamless stay while working alongside a passionate team in a fast-paced luxury hotel environment. No two days are the same—",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5978757725"
-      }
-    },
-    {
       "id": "adzuna:5999798700",
       "title": "Food & Beverage All Rounder",
       "category": "Hospitality",
@@ -41899,6 +41859,31 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5999798700"
+      }
+    },
+    {
+      "id": "adzuna:5978757725",
+      "title": "Guest Service Agent - Full Time",
+      "category": "Hospitality",
+      "employmentType": null,
+      "employer": "M GALLERY",
+      "location": {
+        "city": "Sydney",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-11-26T06:38:01.000Z",
+      "firstSeenAt": "2026-11-26T15:58:16.933Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Job Description As a Guest Service Agent , you'll be responsible for delivering warm, personalised service from arrival through to departure. You'll ensure every guest enjoys a seamless stay while working alongside a passionate team in a fast-paced luxury hotel environment. No two days are the same—",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5978757725"
       }
     },
     {
@@ -42674,31 +42659,6 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5998256009"
-      }
-    },
-    {
-      "id": "adzuna:5979367671",
-      "title": "Guest Service Agent - Full Time",
-      "category": "Hospitality",
-      "employmentType": "full_time",
-      "employer": "Accor",
-      "location": {
-        "city": "Sydney",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-26T20:34:51.000Z",
-      "firstSeenAt": "2026-12-08T05:53:07.104Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Company Description Who We Are At The William Inglis Hotel – MGallery South West Sydney , we pride ourselves on blending rich history, modern luxury and heartfelt hospitality. As one of Sydney's most unique hospitality destinations, we are home to luxury accommodation, award-winning dining, weddings",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5979367671"
       }
     },
     {
@@ -43703,7 +43663,7 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/5999326284?se=VjFxEZD58RGItqoletWahQ&v=579DBEE1AB985CEAAC5B8F74025E80306D699FE2"
+        "url": "https://www.adzuna.com.au/land/ad/5999326284?se=oDde-8z58RGnyNp6in2TQg&v=579DBEE1AB985CEAAC5B8F74025E80306D699FE2"
       }
     },
     {
@@ -43753,7 +43713,7 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/5978178975?se=VjFxEZD58RGItqoletWahQ&v=9E1BF3BB0AAD124EE6D8B6793885D54FBB71607F"
+        "url": "https://www.adzuna.com.au/land/ad/5978178975?se=oDde-8z58RGnyNp6in2TQg&v=9E1BF3BB0AAD124EE6D8B6793885D54FBB71607F"
       }
     },
     {
@@ -45587,36 +45547,6 @@
       }
     },
     {
-      "id": "adzuna:5969926686",
-      "title": "Receptionist - Automotive Group",
-      "category": "Hospitality",
-      "employmentType": "full_time",
-      "employer": "Werribee Automotive Group",
-      "location": {
-        "city": "Melbourne",
-        "state": "VIC",
-        "postcode": null
-      },
-      "pay": {
-        "min": 50000,
-        "max": 65000,
-        "period": "year",
-        "currency": "AUD"
-      },
-      "postedAt": "2026-11-18T17:22:49.000Z",
-      "firstSeenAt": "2026-11-26T15:58:16.933Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Front Desk Receptionist, do you have the presentation and customer service skills to be the face of our company? Werribee and Western Automotive Group has an opportunity for a professional Service Receptionist to join our team on a full-time ( Monday to Friday ) basis at our Werribee Nissan / Honda ",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5969926686"
-      }
-    },
-    {
       "id": "adzuna:5968642868",
       "title": "Dental assistant",
       "category": "Hospitality",
@@ -45942,6 +45872,36 @@
       }
     },
     {
+      "id": "adzuna:5984800387",
+      "title": "Medical Receptionist | One Day per Week | Southern Sydney",
+      "category": "Hospitality",
+      "employmentType": "full_time",
+      "employer": "Gorilla Jobs",
+      "location": {
+        "city": "Southern Sydney",
+        "state": "NSW",
+        "postcode": null
+      },
+      "pay": {
+        "min": 83200,
+        "max": 93600,
+        "period": "year",
+        "currency": "AUD"
+      },
+      "postedAt": "2026-12-02T01:05:58.000Z",
+      "firstSeenAt": "2026-11-29T14:42:38.612Z",
+      "regionalWork": {
+        "417": "unknown",
+        "462": "unknown"
+      },
+      "summary": "Our client is seeking an experienced Medical Receptionist for a three-month contract within an established mixed billing medical practice in Southern Sydney This position is one day per week every Friday, commencing in the week of 10 August 2026. The contract rate is $40 to $45 per hour. About the R",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5984800387"
+      }
+    },
+    {
       "id": "adzuna:5978622824",
       "title": "Administration Officer (Reception)",
       "category": "Farm",
@@ -46042,36 +46002,6 @@
       }
     },
     {
-      "id": "adzuna:5984800387",
-      "title": "Medical Receptionist | One Day per Week | Southern Sydney",
-      "category": "Hospitality",
-      "employmentType": "full_time",
-      "employer": "Gorilla Jobs",
-      "location": {
-        "city": "Southern Sydney",
-        "state": "NSW",
-        "postcode": null
-      },
-      "pay": {
-        "min": 83200,
-        "max": 93600,
-        "period": "year",
-        "currency": "AUD"
-      },
-      "postedAt": "2026-12-02T01:05:58.000Z",
-      "firstSeenAt": "2026-11-29T14:42:38.612Z",
-      "regionalWork": {
-        "417": "unknown",
-        "462": "unknown"
-      },
-      "summary": "Our client is seeking an experienced Medical Receptionist for a three-month contract within an established mixed billing medical practice in Southern Sydney This position is one day per week every Friday, commencing in the week of 10 August 2026. The contract rate is $40 to $45 per hour. About the R",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5984800387"
-      }
-    },
-    {
       "id": "adzuna:6001577758",
       "title": "Reception Administrative Specialist",
       "category": "Other",
@@ -46147,6 +46077,31 @@
       }
     },
     {
+      "id": "adzuna:5977099506",
+      "title": "Funeral Arranger Conductor",
+      "category": "Hospitality",
+      "employmentType": "full_time",
+      "employer": "Mayday Recruitment",
+      "location": {
+        "city": "Epping",
+        "state": "VIC",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-11-24T23:32:00.000Z",
+      "firstSeenAt": "2026-11-25T16:24:35.228Z",
+      "regionalWork": {
+        "417": "unknown",
+        "462": "unknown"
+      },
+      "summary": "MAYDAY is proud to be partnering with a leading funeral services provider to recruit a Permanent Full-Time Funeral Administrative Arranger (Receptionist) for their Epping, VIC location. This is a rewarding opportunity to join a compassionate and dedicated team, providing a warm and welcoming first p",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5977099506"
+      }
+    },
+    {
       "id": "adzuna:6004460948",
       "title": "Reception Services Officer",
       "category": "Farm",
@@ -46169,36 +46124,6 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/6004460948"
-      }
-    },
-    {
-      "id": "adzuna:5988290877",
-      "title": "Reception Services Officer",
-      "category": "Other",
-      "employmentType": "full_time",
-      "employer": "Department of Justice and Community Safety",
-      "location": {
-        "city": "Melbourne",
-        "state": "VIC",
-        "postcode": null
-      },
-      "pay": {
-        "min": 62104,
-        "max": 79753,
-        "period": "year",
-        "currency": "AUD"
-      },
-      "postedAt": "2026-12-04T03:54:31.000Z",
-      "firstSeenAt": "2026-12-16T08:14:33.903Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "At the Department of Justice and Community Safety, we¿re looking for people who want to make a difference. People who take pride in their work. People who get things done. People who are committed to making Victoria a safer place. We embrace diversity and strive to have a workforce that reflects the",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5988290877"
       }
     },
     {
@@ -46277,31 +46202,6 @@
       }
     },
     {
-      "id": "adzuna:5977099506",
-      "title": "Funeral Arranger Conductor",
-      "category": "Hospitality",
-      "employmentType": "full_time",
-      "employer": "Mayday Recruitment",
-      "location": {
-        "city": "Epping",
-        "state": "VIC",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-11-24T23:32:00.000Z",
-      "firstSeenAt": "2026-11-25T16:24:35.228Z",
-      "regionalWork": {
-        "417": "unknown",
-        "462": "unknown"
-      },
-      "summary": "MAYDAY is proud to be partnering with a leading funeral services provider to recruit a Permanent Full-Time Funeral Administrative Arranger (Receptionist) for their Epping, VIC location. This is a rewarding opportunity to join a compassionate and dedicated team, providing a warm and welcoming first p",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5977099506"
-      }
-    },
-    {
       "id": "adzuna:5993456685",
       "title": "Front Desk Coordinator & Dental Assistant | Make Bendigo Your Next Move",
       "category": "Other",
@@ -46329,6 +46229,31 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5993456685"
+      }
+    },
+    {
+      "id": "adzuna:6007167340",
+      "title": "Senior Dental Assistant/Receptionist - Maven Dental Maroochydore",
+      "category": "Hospitality",
+      "employmentType": "part_time",
+      "employer": "Abano Healthcare",
+      "location": {
+        "city": "Maroochydore Area",
+        "state": "QLD",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-17T07:23:47.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unknown",
+        "462": "unknown"
+      },
+      "summary": "Company Description Maven Dental Maroochydore is located on Plaza Parade and provides general, restorative and implant dentistry to patients across Maroochydore and the Sunshine Coast. Our team takes a personalised approach to patient care, helping individuals and families feel comfortable and well ",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/6007167340"
       }
     },
     {
@@ -46387,6 +46312,31 @@
       }
     },
     {
+      "id": "adzuna:5992473892",
+      "title": "Receptionist",
+      "category": "Hospitality",
+      "employmentType": "full_time",
+      "employer": "Cmc",
+      "location": {
+        "city": "Australia",
+        "state": null,
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-07T01:36:53.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unknown",
+        "462": "unknown"
+      },
+      "summary": "Create a welcoming and professional experience for employees, candidates and visitors Be at the heart of the office, keeping things organised, people supported and the day running smoothly Perfect for an experienced Receptionist who loves being organised, enjoys looking after people and takes pride ",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5992473892"
+      }
+    },
+    {
       "id": "adzuna:5995054167",
       "title": "DTA CONTRACTORS - Civil Plant Operator (Earthmoving plant operator); Civil labourer",
       "category": "Farm",
@@ -46417,31 +46367,6 @@
       }
     },
     {
-      "id": "adzuna:5998963075",
-      "title": "Vehicle Service Agent / Car Detailer (Fulltime)",
-      "category": "Other",
-      "employmentType": "full_time",
-      "employer": "Avis Budget Group",
-      "location": {
-        "city": "Darwin Region",
-        "state": "NT",
-        "postcode": null
-      },
-      "pay": null,
-      "postedAt": "2026-12-11T15:20:09.000Z",
-      "firstSeenAt": "2026-12-11T05:07:18.806Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Keeping our fleet looking like new is essential to our operations so we are looking for people who aren't scared of hard work and have a keen eye to detail to come and be part of our fantastic team! · Fulltime permanent role – Darwin Airport based · Big, stable, global company with opportunity to mo",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/5998963075?se=wIqIE5D58RG0VZdvhBX8kw&v=F9F12ECA46591D5BE3FCA2D00B3A62AC0C6FF133"
-      }
-    },
-    {
       "id": "adzuna:5998963081",
       "title": "Vehicle Service Agent / Car Detailer (Casual)",
       "category": "Other",
@@ -46463,7 +46388,32 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/5998963081?se=wIqIE5D58RG0VZdvhBX8kw&v=39F66CA3A81E6AAB4124DBFDE49A3B3052ACE61B"
+        "url": "https://www.adzuna.com.au/land/ad/5998963081?se=rkyt_Mz58RGibrMDDdm1XQ&v=39F66CA3A81E6AAB4124DBFDE49A3B3052ACE61B"
+      }
+    },
+    {
+      "id": "adzuna:5998963075",
+      "title": "Vehicle Service Agent / Car Detailer (Fulltime)",
+      "category": "Other",
+      "employmentType": "full_time",
+      "employer": "Avis Budget Group",
+      "location": {
+        "city": "Darwin Region",
+        "state": "NT",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-12-11T15:20:09.000Z",
+      "firstSeenAt": "2026-12-11T05:07:18.806Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "Keeping our fleet looking like new is essential to our operations so we are looking for people who aren't scared of hard work and have a keen eye to detail to come and be part of our fantastic team! · Fulltime permanent role – Darwin Airport based · Big, stable, global company with opportunity to mo",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/land/ad/5998963075?se=rkyt_Mz58RGibrMDDdm1XQ&v=F9F12ECA46591D5BE3FCA2D00B3A62AC0C6FF133"
       }
     },
     {
@@ -46488,7 +46438,7 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/6004811222?se=wIqIE5D58RG0VZdvhBX8kw&v=62B30BED1247F2B2F6DFBAB24A4DAEC93DE64F18"
+        "url": "https://www.adzuna.com.au/land/ad/6004811222?se=rkyt_Mz58RGibrMDDdm1XQ&v=62B30BED1247F2B2F6DFBAB24A4DAEC93DE64F18"
       }
     },
     {
@@ -46513,7 +46463,7 @@
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/land/ad/6004811221?se=wIqIE5D58RG0VZdvhBX8kw&v=A63D1939945DC2C9FE511EC98FBA2914CA5C9B2E"
+        "url": "https://www.adzuna.com.au/land/ad/6004811221?se=rkyt_Mz58RGibrMDDdm1XQ&v=A63D1939945DC2C9FE511EC98FBA2914CA5C9B2E"
       }
     },
     {
@@ -46837,33 +46787,33 @@
       }
     },
     {
-      "id": "adzuna:5973910710",
+      "id": "adzuna:6007179632",
       "title": "Labourer",
-      "category": "Other",
-      "employmentType": "part_time",
-      "employer": "Synergie",
+      "category": "Warehouse",
+      "employmentType": "full_time",
+      "employer": "Aston Advantage",
       "location": {
-        "city": "Adelaide",
-        "state": "SA",
+        "city": "Richlands",
+        "state": "QLD",
         "postcode": null
       },
       "pay": {
-        "min": 79040,
-        "max": 79040,
+        "min": 72800,
+        "max": 72800,
         "period": "year",
         "currency": "AUD"
       },
-      "postedAt": "2026-11-21T20:35:05.000Z",
-      "firstSeenAt": "2026-12-13T07:11:08.836Z",
+      "postedAt": "2026-12-17T07:33:33.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
       "regionalWork": {
         "417": "unlikely",
         "462": "unlikely"
       },
-      "summary": "We think outside the box by redefining recruitment. Through long-term partnerships, we connect the right people with the right opportunities to shape careers and drive change in Australia and beyond. Synergie Australia is seeking reliable Labourers for our client in the modular building industry , l",
+      "summary": "Job Description Labourer | $35/hr | 1pm Friday Knock-Off | Bonus Annual CPI Increase | Richlands ️ Opportunity: Forklift, steel and workshop work with a manufacturer producing infrastructure products. You’ll load and unload trucks, move materials around the yard and jump in with the workshop team wh",
       "source": {
         "id": "adzuna",
         "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5973910710"
+        "url": "https://www.adzuna.com.au/details/6007179632"
       }
     },
     {
@@ -48412,6 +48362,31 @@
       }
     },
     {
+      "id": "adzuna:5978118151",
+      "title": "Manufacturing Labourer",
+      "category": "Warehouse",
+      "employmentType": "full_time",
+      "employer": "AWX",
+      "location": {
+        "city": "Ormeau",
+        "state": "QLD",
+        "postcode": null
+      },
+      "pay": null,
+      "postedAt": "2026-11-25T19:46:28.000Z",
+      "firstSeenAt": "2026-12-17T03:49:29.640Z",
+      "regionalWork": {
+        "417": "unlikely",
+        "462": "unlikely"
+      },
+      "summary": "AWX are currently seeking reliable and hardworking Manufacturing & Production Labourers to join a well-established manufacturing facility based in Ormeau. These positions offer ongoing work, consistent hours and the opportunity to work across various production, yard and dispatch areas within a fast",
+      "source": {
+        "id": "adzuna",
+        "name": "Adzuna",
+        "url": "https://www.adzuna.com.au/details/5978118151"
+      }
+    },
+    {
       "id": "adzuna:5977104488",
       "title": "Meat Process Workers",
       "category": "Other",
@@ -48769,36 +48744,6 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5995336395"
-      }
-    },
-    {
-      "id": "adzuna:5973436586",
-      "title": "Factory Labourer - Laundry",
-      "category": "Other",
-      "employmentType": "full_time",
-      "employer": "Excel Recruitment",
-      "location": {
-        "city": "Footscray",
-        "state": "VIC",
-        "postcode": null
-      },
-      "pay": {
-        "min": 68640,
-        "max": 68640,
-        "period": "year",
-        "currency": "AUD"
-      },
-      "postedAt": "2026-11-21T14:17:19.000Z",
-      "firstSeenAt": "2026-11-21T04:40:45.249Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Our client, a well-established commercial laundry company in Footscray, is seeking reliable and physically fit Factory Labourers to join their busy production team. This role is ideal for candidates with previous experience in meat processing, food production, waste management or other strong-smelli",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5973436586"
       }
     },
     {
@@ -50479,36 +50424,6 @@
         "id": "adzuna",
         "name": "Adzuna",
         "url": "https://www.adzuna.com.au/details/5975702614"
-      }
-    },
-    {
-      "id": "adzuna:5970865674",
-      "title": "Food Process Worker",
-      "category": "Other",
-      "employmentType": "full_time",
-      "employer": "Zoom Recruitment & Training",
-      "location": {
-        "city": "Eagle Farm",
-        "state": "QLD",
-        "postcode": null
-      },
-      "pay": {
-        "min": 72800,
-        "max": 74880,
-        "period": "year",
-        "currency": "AUD"
-      },
-      "postedAt": "2026-11-19T11:44:08.000Z",
-      "firstSeenAt": "2026-11-19T04:55:12.673Z",
-      "regionalWork": {
-        "417": "unlikely",
-        "462": "unlikely"
-      },
-      "summary": "Food Process Operator - Eagle Farm Monday to Friday | 5:00am - 1:00pm | Temp to Perm Opportunity Looking for an early start and a role with genuine long-term potential? We are seeking reliable and hardworking Food Production Operators to join a busy food manufacturing facility based in Eagle Farm. T",
-      "source": {
-        "id": "adzuna",
-        "name": "Adzuna",
-        "url": "https://www.adzuna.com.au/details/5970865674"
       }
     },
     {
